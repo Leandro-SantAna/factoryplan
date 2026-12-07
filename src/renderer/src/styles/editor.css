@@ -1,0 +1,2321 @@
+/* ---------- Editor real: lista de blueprints com pastas ---------- */
+.bp-row {
+  cursor: pointer;
+  position: relative;
+}
+.bp-row .row-actions {
+  margin-left: auto;
+  display: none;
+  gap: 2px;
+}
+.bp-row:hover .row-actions {
+  display: flex;
+}
+.bp-row-text {
+  flex: 1;
+}
+.row-act {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.row-act:hover {
+  background: #2e333b;
+  color: var(--text);
+}
+.row-act.on {
+  color: var(--accent);
+}
+.row-act.danger:hover {
+  color: var(--danger);
+}
+.bp-letter {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--raised);
+  color: var(--text-2);
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.list-caption {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #7d848f;
+  padding: 6px 4px 0;
+}
+.inline-name {
+  flex: 1;
+  min-width: 0;
+  height: 30px;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  background: var(--field);
+  color: var(--text);
+  font-size: 13px;
+  padding: 0 8px;
+  outline: none;
+}
+.folder-head {
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 4px 0 8px;
+  cursor: pointer;
+  color: var(--text-2);
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+.folder-head:hover {
+  background: #1f2329;
+}
+.folder-head .row-act {
+  display: none;
+}
+.folder-head:hover .row-act {
+  display: flex;
+}
+.folder-head.drop-into {
+  border-color: var(--accent);
+  background: #241e12;
+}
+.folder-chev {
+  width: 10px;
+  color: var(--muted);
+}
+.folder-name {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.folder-count {
+  font-size: 11px;
+  color: var(--muted);
+  font-weight: 400;
+}
+.folder-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 12px;
+  border-left: 1px solid var(--line-2);
+  margin-left: 12px;
+}
+.folder-empty {
+  font-size: 11px;
+  color: #7d848f;
+  padding: 8px 6px;
+}
+.bp-row-wrap.drop-before::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -4px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--accent);
+}
+.bp-row-wrap.dragging {
+  opacity: 0.4;
+}
+.drop-zone {
+  margin-top: 4px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px dashed var(--line-4);
+  color: var(--muted);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.drop-zone.over {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- Cards reais ---------- */
+.node-select {
+  width: 100%;
+  height: 26px;
+  border-radius: 5px;
+  border: 1px solid var(--line-3);
+  background: var(--field);
+  color: var(--text);
+  font-size: 11px;
+  padding: 0 4px;
+  outline: none;
+  cursor: pointer;
+}
+.node-line {
+  display: block;
+  height: 26px;
+  line-height: 26px;
+  font-size: 11px;
+  color: var(--text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fnode {
+  width: 200px;
+}
+.pin .mono {
+  color: var(--text);
+}
+/* Durante uma ligação, os pinos que não aceitam o produto ficam apagados. */
+.canvas .react-flow__handle.connectingto {
+  outline: 2px solid var(--accent);
+}
+.canvas .react-flow__handle.connectionindicator:not(.valid):not(.connectingfrom) {
+  opacity: 1;
+}
+.canvas-hint {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px dashed var(--line-4);
+  background: rgba(25, 28, 33, 0.85);
+  color: var(--muted);
+  font-size: 13px;
+  pointer-events: none;
+}
+.check-add {
+  margin-top: 6px;
+}
+.check-add .field {
+  width: 100%;
+  height: 32px;
+  font-size: 12px;
+  border-style: dashed;
+}
+.card-panel select.field {
+  height: 38px;
+  cursor: pointer;
+}
+
+/* Pinos em linhas: entradas em cima (pino à esquerda), saídas embaixo (pino à direita). */
+.pin-list {
+  display: flex;
+  flex-direction: column;
+  padding: 4px 0;
+}
+.pin-list .pin {
+  height: 22px;
+  width: 100%;
+  font-size: 11px;
+}
+.pin-list .pin.in {
+  padding: 0 10px 0 10px;
+}
+.pin-list .pin.out {
+  justify-content: flex-end;
+  padding: 0 10px 0 10px;
+}
+.pin-list .pin .pin-item {
+  flex: 1;
+  min-width: 0;
+}
+.pin-list .pin.out .pin-item {
+  text-align: right;
+}
+.pin-list .pin img {
+  width: 16px;
+  height: 16px;
+}
+.pin-sep {
+  height: 1px;
+  margin: 3px 10px;
+  background: var(--line);
+}
+.fnode-recipe {
+  height: auto;
+  padding: 6px 8px;
+}
+.fnode-foot {
+  height: 24px;
+}
+/* Fios: o selecionado fica laranja; passar o mouse destaca o próprio fio (mais grosso e com brilho). */
+.canvas .react-flow__edge.selected .react-flow__edge-path {
+  stroke: var(--accent) !important;
+}
+.canvas .react-flow__edge .react-flow__edge-path {
+  transition: stroke-width 0.12s ease, filter 0.12s ease;
+}
+.canvas .react-flow__edge:hover .react-flow__edge-path {
+  stroke-width: 5px !important;
+  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.55)) drop-shadow(0 0 8px rgba(245, 165, 36, 0.45));
+}
+.canvas .react-flow__edge-interaction,
+.canvas .react-flow__edge {
+  cursor: pointer;
+}
+/* Pontas do fio selecionado: cursor de mover. */
+.canvas .react-flow__edgeupdater {
+  cursor: move;
+  fill: transparent;
+  stroke: none;
+}
+.canvas .react-flow__handle {
+  cursor: crosshair;
+}
+.sel-hint {
+  margin: 12px !important;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(25, 28, 33, 0.92);
+  border: 1px solid var(--line-2);
+  font-size: 12px;
+  color: var(--text-2);
+}
+.canvas .react-flow__node.selected .fnode {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.canvas .react-flow__nodesselection-rect {
+  border: 1px dashed var(--accent);
+  background: rgba(245, 165, 36, 0.06);
+}
+.canvas .react-flow__selection {
+  border: 1px dashed var(--accent);
+  background: rgba(245, 165, 36, 0.08);
+}
+
+/* Grupos (Ctrl+G): fundo com borda tracejada em volta dos cards. */
+.canvas .react-flow__node-group {
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+.fgroup {
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  border: 1.5px dashed rgba(200, 206, 214, 0.45);
+  background: rgba(200, 206, 214, 0.04);
+  cursor: move;
+}
+.fgroup.selected {
+  border-color: var(--accent);
+  background: rgba(245, 165, 36, 0.06);
+}
+.fgroup-tag {
+  position: absolute;
+  left: 12px;
+  top: -10px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--bg);
+  padding: 0 6px;
+  border-radius: 4px;
+}
+.fgroup.selected .fgroup-tag {
+  color: var(--accent);
+}
+
+/* Sem a marca de seleção padrão do React Flow (linha fina de cantos retos): cards e grupos já
+   têm o próprio destaque. A área de arraste da seleção múltipla continua, só que invisível. */
+.canvas .react-flow__node-group,
+.canvas .react-flow__node-group.selected,
+.canvas .react-flow__node-card,
+.canvas .react-flow__node-card.selected {
+  box-shadow: none !important;
+  outline: none !important;
+}
+.canvas .react-flow__nodesselection-rect {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Título do grupo: duplo clique para renomear. */
+.fgroup-tag {
+  cursor: text;
+  text-transform: none !important;
+  letter-spacing: 0.2px !important;
+  font-size: 11px !important;
+}
+.fgroup-name {
+  position: absolute;
+  left: 8px;
+  top: -13px;
+  width: 200px;
+  height: 24px;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  background: var(--field);
+  color: var(--text);
+  font-size: 12px;
+  padding: 0 8px;
+  outline: none;
+}
+
+/* Cor do grupo (painel do grupo): borda e fundo seguem --gc. */
+.fgroup[style*='--gc'] {
+  border-color: color-mix(in srgb, var(--gc) 70%, transparent);
+  background: color-mix(in srgb, var(--gc) 9%, transparent);
+}
+.fgroup[style*='--gc'] .fgroup-tag {
+  color: var(--gc);
+}
+.fgroup[style*='--gc'].selected {
+  border-color: var(--gc);
+  border-style: solid;
+  background: color-mix(in srgb, var(--gc) 13%, transparent);
+}
+.group-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.group-colors .swatch {
+  cursor: pointer;
+}
+.group-colors .swatch.default {
+  border: 2px dashed rgba(200, 206, 214, 0.55);
+}
+.group-colors .swatch.default[aria-pressed='true'] {
+  border: 2px solid #ffffff;
+}
+.group-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.group-cards li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--panel-2);
+  font-size: 12px;
+}
+
+/* Trilho: área que rola + dica flutuante (ver Sidebar.tsx). */
+.rail {
+  gap: 0;
+}
+.rail-body {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow-y: auto;
+  scrollbar-width: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 10px;
+}
+.rail-body::-webkit-scrollbar {
+  display: none;
+}
+/* Sem encolher quando o trilho passa da altura (rola igual à lista). */
+.rail-body > *,
+.rail-folder-body > * {
+  flex-shrink: 0;
+}
+.rail-ghost {
+  visibility: hidden;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 44px;
+}
+.rail-hsep {
+  width: 28px;
+}
+.rail-folder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.rail-folder-head {
+  width: 44px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rail-folder-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.rail-btn.toggle:hover,
+.rail-folder-head:hover {
+  background: #22262c;
+  color: var(--text);
+}
+.rail-folder-head {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+.rail > .tip.on {
+  opacity: 1;
+}
+
+/* Trilho: fixados e pastas agrupados visualmente. */
+.rail-pinned,
+.rail-folder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.rail-mark {
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rail-folder {
+  width: 52px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  padding: 3px 0;
+}
+.rail-folder.open {
+  background: #1c1f24;
+  border-color: var(--line-2);
+}
+.rail-folder-head {
+  position: relative;
+  height: 32px;
+  color: #9aa1ac;
+}
+.rail-folder.open .rail-folder-head {
+  color: #c8ced6;
+}
+.rail-count {
+  position: absolute;
+  right: 2px;
+  bottom: 0;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 3px;
+  border-radius: 8px;
+  background: #2a2f37;
+  color: #c8ced6;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 15px;
+  text-align: center;
+}
+.rail-body .rail-sep {
+  flex-shrink: 0;
+}
+
+/* Ícone do blueprint (escolhido pelo usuário) no cabeçalho. */
+.bp-icon-wrap {
+  position: relative;
+  flex: none;
+}
+.bp-icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--line-2);
+  background: var(--raised);
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+.bp-icon-btn.empty {
+  border-style: dashed;
+}
+.bp-icon-btn:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.bp-icon-btn img {
+  width: 30px;
+  height: 30px;
+}
+.icon-picker {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 380px;
+  max-height: 440px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  border: 1px solid var(--line-4);
+  background: var(--panel);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+  z-index: 60;
+}
+.icon-picker-top {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.icon-picker-top .field {
+  flex: 1;
+}
+.icon-picker-body {
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.icon-picker-body section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+}
+.icon-cell {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+.icon-cell:hover {
+  background: #22262c;
+}
+.icon-cell[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: #3a2e17;
+}
+.icon-cell img {
+  width: 30px;
+  height: 30px;
+}
+
+/* Nome do blueprint no título: duplo clique para renomear. */
+.bp-title h1 {
+  cursor: text;
+}
+.bp-title-edit {
+  display: flex;
+  max-width: 420px;
+}
+/* Mesma altura, fonte e posição do texto do h1: o cabeçalho não muda de tamanho ao editar. */
+.bp-title h1 {
+  line-height: 23px;
+}
+.bp-title-edit .inline-name {
+  flex: 1;
+  height: 23px;
+  line-height: 21px;
+  font-family: var(--font-title);
+  font-size: 18px;
+  font-weight: 600;
+  padding: 0 6px;
+  margin-left: -7px;
+  border-radius: 5px;
+}
+
+/* Cabeçalho do blueprint com a mesma altura do "Resumo do blueprint" (56px), com ou sem ícone. */
+.bp-head {
+  height: 56px;
+  min-height: 56px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Seletor de receita com ícones (editor/RecipeSelect.tsx). */
+.recipe-select {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line-3);
+  background: var(--field);
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  outline: none;
+}
+.recipe-select:hover,
+.recipe-select.open,
+.recipe-select:focus-visible {
+  border-color: var(--accent);
+}
+.recipe-select > svg {
+  flex: none;
+  margin-left: auto;
+  color: var(--muted);
+}
+.recipe-select.node {
+  height: 26px;
+  border-radius: 5px;
+  padding: 0 6px 0 5px;
+  font-size: 11px;
+}
+.recipe-select.node img {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.recipe-select.panel {
+  height: 38px;
+  border-radius: 8px;
+  padding: 0 10px 0 8px;
+  font-size: 13px;
+  gap: 8px;
+}
+.recipe-select.panel img {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+.recipe-select-text {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.recipe-select-text.placeholder {
+  color: var(--muted);
+}
+.alt-mini {
+  flex: none;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--accent);
+  border: 1px solid #6b5220;
+  background: #3a2e17;
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+.recipe-list {
+  position: fixed;
+  z-index: 120;
+  max-height: 380px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  border: 1px solid var(--line-4);
+  background: var(--panel);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+  outline: none;
+  overflow: hidden;
+}
+.recipe-list-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  height: 38px;
+  flex: none;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+}
+.recipe-list-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+}
+.recipe-list-body {
+  overflow-y: auto;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+}
+.recipe-opt {
+  flex: none;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px 0 4px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-2);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+.recipe-opt.active {
+  background: #22262c;
+  color: var(--text);
+}
+.recipe-opt[aria-selected='true'] {
+  background: #3a2e17;
+  color: var(--text);
+}
+.recipe-opt[aria-selected='true'].active {
+  background: #46381c;
+}
+.recipe-opt-icon {
+  width: 30px;
+  height: 30px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+}
+.recipe-opt-icon img {
+  width: 26px;
+  height: 26px;
+}
+.recipe-opt-name {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.recipe-opt.none .recipe-opt-name {
+  color: var(--muted);
+}
+.recipe-list-empty {
+  padding: 12px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Letra no lugar do ícone (blueprint sem ícone) nas listas com ícones. */
+.opt-letter {
+  flex: none;
+  border-radius: 6px;
+  background: var(--raised);
+  color: var(--text-2);
+  font-family: var(--font-title);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Checklist: item concluído com o check e o texto em verde. */
+.checklist input:checked {
+  accent-color: var(--ok);
+}
+.checklist label.done {
+  color: var(--ok);
+}
+.checklist label.done span {
+  text-decoration-color: rgba(111, 211, 154, 0.55);
+}
+
+/* Editor: zoom logo acima do minimapa, no canto inferior esquerdo (minimapa 104px + margens). */
+.zoom-panel-wrap.above-minimap {
+  margin: 0 0 124px 12px !important;
+}
+/* Dock fixo à esquerda, logo depois do minimapa (168px + margem de 12px + 12px de folga = 192px).
+   Não centraliza: assim não muda de lugar quando um painel abre ou fecha. */
+.dock-wrap.beside-minimap {
+  left: 192px;
+  bottom: 12px;
+  transform: none;
+  max-width: calc(100% - 208px);
+}
+
+/* Minimapa do editor: quadro de 168×104 com 6px de folga em volta do desenho (156×92). */
+.canvas .minimap.padded,
+.map .minimap.padded {
+  width: 168px !important;
+  height: 104px !important;
+  padding: 6px;
+  background: #1b1e23;
+}
+.canvas .minimap.padded svg,
+.map .minimap.padded svg {
+  width: 156px;
+  height: 92px;
+  display: block;
+}
+
+/* Grupo travado: fundo sem cursor de mover; cadeado no título; opções no painel do grupo. */
+.fgroup.locked {
+  cursor: default;
+}
+.fgroup-lock {
+  display: inline-flex;
+  margin-left: 6px;
+  vertical-align: -1px;
+  opacity: 0.85;
+}
+.lock-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.lock-opt input {
+  width: 16px;
+  height: 16px;
+  margin: 2px 0 0;
+  accent-color: var(--accent);
+  flex: none;
+}
+
+/* ---------- Cálculo em cascata ---------- */
+/* Card com entrada faltando: borda vermelha discreta e faixa de aviso abaixo da receita. */
+.fnode.short {
+  border-color: rgba(244, 140, 140, 0.55);
+}
+.fnode-alert {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 8px 2px;
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: rgba(244, 140, 140, 0.12);
+  color: var(--danger);
+  font-size: 10.5px;
+  line-height: 1.3;
+}
+.fnode-alert span {
+  min-width: 0;
+}
+.fnode-alert svg {
+  flex: none;
+}
+.pin .mono.pin-short {
+  color: var(--danger);
+}
+.pin .mono.pin-reduced {
+  color: #e5c15a;
+}
+/* Sobra: o que a saída produz e ninguém absorve (pino laranja). */
+.pin-surplus {
+  flex: none;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: rgba(245, 165, 36, 0.16);
+  color: var(--accent);
+  font-size: 10px;
+  line-height: 15px;
+}
+.canvas .pin-handle.surplus {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.canvas .pin-handle.short {
+  box-shadow: 0 0 0 2px var(--danger);
+}
+/* Quantidade sobre o fio. */
+.canvas .react-flow__edge-textwrapper {
+  pointer-events: none;
+}
+
+/* Fio selecionado: quanto passa e campo para fixar o valor. */
+.sel-hint:has(.edge-rate) {
+  padding: 8px 12px;
+}
+.edge-rate {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  max-width: 720px;
+}
+.edge-rate-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text);
+  font-weight: 600;
+}
+.edge-rate-item img {
+  width: 20px;
+  height: 20px;
+}
+.edge-rate b {
+  color: var(--text);
+}
+.edge-rate-field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.edge-rate-field .field {
+  width: 72px;
+  height: 28px;
+  padding: 0 8px;
+  font-size: 12px;
+}
+.edge-rate .btn-ghost {
+  height: 28px;
+  padding: 0 10px;
+  font-size: 12px;
+}
+/* Saída com fios fixados acima do que produz: a linha toda fica em vermelho. */
+.pin-list .pin.over {
+  background: rgba(244, 140, 140, 0.16);
+}
+.pin-list .pin.over .pin-item,
+.pin-list .pin.over .mono {
+  color: var(--danger);
+}
+/* Observação da saída: separada da linha do produto por um tracejado, menor e mais apagada. */
+.pin-over-msg {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin: 0 0 4px;
+  padding: 2px 10px 3px;
+  background: rgba(244, 140, 140, 0.07);
+  border-top: 1px dashed rgba(244, 140, 140, 0.35);
+  color: rgba(244, 140, 140, 0.85);
+  font-size: 9.5px;
+  line-height: 1.3;
+}
+.pin-over-msg svg {
+  flex: none;
+}
+/* Observação de entrada: alinhada à esquerda, como a linha da entrada. */
+.pin-over-msg.in {
+  justify-content: flex-start;
+}
+/* Entrada recebendo em excesso: mesmo formato da falta, em laranja. */
+.pin-list .pin.excess {
+  background: rgba(245, 165, 36, 0.14);
+}
+.pin-list .pin.excess .pin-item,
+.pin .mono.pin-excess {
+  color: var(--accent);
+}
+.pin-over-msg.excess {
+  background: rgba(245, 165, 36, 0.06);
+  border-top-color: rgba(245, 165, 36, 0.35);
+  color: rgba(245, 165, 36, 0.9);
+}
+
+/* Painel do card: entradas e saídas com os fios de cada produto. */
+.pin-detail-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.pin-detail-wrap:nth-last-child(2) {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.pin-status {
+  font-size: 11px;
+}
+.pin-status.bad {
+  color: var(--danger);
+}
+.pin-status.warn {
+  color: var(--accent);
+}
+.pin-status.ok {
+  color: var(--ok);
+}
+.pin-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-left: 46px;
+}
+.pin-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+.pin-link-name {
+  flex: 1;
+  min-width: 0;
+  color: var(--text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pin-link .field {
+  height: 28px;
+  width: 64px !important;
+  padding: 0 8px;
+  font-size: 12px;
+}
+.pin-link.fixed .field {
+  border-color: rgba(245, 165, 36, 0.6);
+  color: var(--accent);
+}
+.pin-link-auto {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.pin-link-auto:hover {
+  background: var(--line-2);
+  color: var(--text);
+}
+
+/* Painel do card: quadros que abrem e fecham (a escolha vale para todos os cards). */
+.card-box .box-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: -2px 0;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  text-align: left;
+}
+.card-box .box-head:hover,
+.card-box .box-head:hover .eyebrow {
+  color: var(--text-2);
+}
+.card-box.closed {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.box-toggle {
+  align-self: flex-start;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.box-toggle:hover {
+  background: var(--line-2);
+  color: var(--text);
+}
+.card-note {
+  resize: vertical;
+  min-height: 64px;
+  line-height: 1.45;
+}
+
+/* Campo numérico digitável (clock do card, zoom do board). */
+.num-input {
+  height: 24px;
+  padding: 0 6px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--text);
+  font-size: 12px;
+  text-align: right;
+  outline: none;
+}
+.num-input:hover {
+  border-color: var(--line-3);
+}
+.num-input:focus {
+  border-color: var(--accent);
+  background: var(--panel);
+}
+.clock-value {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-weight: 700;
+}
+.clock-value .num-input {
+  width: 64px;
+  font-weight: 700;
+}
+.zoom-panel .zoom-value {
+  display: flex;
+  align-items: center;
+  width: auto;
+  gap: 0;
+}
+.zoom-panel .zoom-value .num-input {
+  width: 38px;
+  height: 26px;
+  padding: 0 2px;
+  font-size: 11px;
+}
+.zoom-panel .zoom-value > span {
+  width: auto;
+  padding-right: 4px;
+  color: var(--muted);
+}
+
+/* ---------- Problemas do blueprint ---------- */
+/* Triângulo vermelho no canto superior direito do board, com a quantidade de erros. */
+.problems-badge-wrap {
+  margin: 12px !important;
+}
+.problems-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 11px 0 9px;
+  border: 1px solid rgba(244, 140, 140, 0.55);
+  border-radius: 9px;
+  background: rgba(58, 24, 26, 0.92);
+  color: var(--danger);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+.problems-badge:hover {
+  background: rgba(80, 30, 33, 0.95);
+  border-color: var(--danger);
+}
+.problems-panel .card-panel-body {
+  gap: 8px;
+}
+.problems-empty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 10px;
+  background: rgba(111, 211, 154, 0.08);
+  color: var(--ok);
+}
+.problem-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 10px 10px 12px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--danger);
+  border-radius: 9px;
+  background: var(--panel-2);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.problem-row.aviso {
+  border-left-color: var(--accent);
+}
+.problem-row:hover {
+  border-color: var(--line-3);
+  background: var(--raised);
+}
+.problem-row > svg {
+  align-self: center;
+  color: var(--muted);
+  flex: none;
+}
+.problem-icon {
+  flex: none;
+  margin-top: 1px;
+  color: var(--danger);
+}
+.problem-row.aviso .problem-icon {
+  color: var(--accent);
+}
+.problem-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.problem-text b {
+  font-size: 12.5px;
+}
+.problem-card {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--text-2);
+}
+.problem-card img {
+  width: 18px;
+  height: 18px;
+}
+.problem-foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+.problem-kind {
+  font-size: 11px;
+  color: var(--muted-2);
+}
+.problem-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 11px;
+  color: var(--muted);
+}
+.problem-open:hover {
+  color: var(--accent);
+}
+
+/* Botões do canto do board: erros (vermelho) e, abaixo, avisos de produção em excesso (laranja). */
+.problems-badge-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.problems-badge.warn {
+  border-color: rgba(245, 165, 36, 0.55);
+  background: rgba(58, 42, 14, 0.92);
+  color: var(--accent);
+}
+.problems-badge.warn:hover {
+  background: rgba(80, 56, 18, 0.95);
+  border-color: var(--accent);
+}
+.problems-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.problems-tabs .mono {
+  margin-left: 4px;
+  opacity: 0.75;
+}
+
+/* Zoom acima do minimapa: mesma largura do minimapa (168px). */
+.zoom-panel-wrap.above-minimap .zoom-panel {
+  box-sizing: border-box;
+  width: 168px;
+  gap: 0;
+}
+.zoom-panel-wrap.above-minimap .zoom-panel button {
+  flex: none;
+}
+.zoom-panel-wrap.above-minimap .zoom-panel .zoom-value {
+  flex: 1;
+  justify-content: center;
+}
+.zoom-panel-wrap.above-minimap .zoom-panel .fit {
+  padding: 0 8px;
+}
+
+/* "Envia" com vários produtos: pino vazio embaixo para ligar mais um. */
+.pin-list .pin.add-slot .pin-item {
+  color: var(--muted-2);
+  font-style: italic;
+}
+.canvas .pin.add-slot .pin-handle {
+  background: transparent !important;
+  border: 2px dashed var(--muted) !important;
+}
+.product-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.product-row > :first-child {
+  flex: 1;
+  min-width: 0;
+}
+.product-row .field {
+  width: 64px !important;
+}
+
+/* ---------- Ligação em andamento: destaca onde dá para soltar ---------- */
+/* Cards sem nenhum pino compatível ficam apagados; os compatíveis ganham borda verde-água. */
+.fnode.link-dim {
+  opacity: 0.4;
+}
+.fnode.link-target {
+  border-color: rgba(79, 209, 197, 0.7);
+}
+.pin-list .pin.link-no {
+  opacity: 0.35;
+}
+.pin-list .pin.link-ok {
+  background: rgba(79, 209, 197, 0.12);
+}
+.pin-list .pin.link-ok .pin-item {
+  color: var(--text);
+}
+.canvas .pin-handle.link-ok {
+  width: 14px !important;
+  height: 14px !important;
+  border-color: #4fd1c5 !important;
+  box-shadow: 0 0 0 3px rgba(79, 209, 197, 0.35), 0 0 10px rgba(79, 209, 197, 0.8) !important;
+  animation: link-pulse 1s ease-in-out infinite;
+}
+.canvas .pin.in .pin-handle.link-ok {
+  left: -8px;
+}
+.canvas .pin.out .pin-handle.link-ok {
+  right: -8px;
+}
+.canvas .pin-handle.link-origin {
+  box-shadow: 0 0 0 3px rgba(245, 165, 36, 0.45) !important;
+}
+@keyframes link-pulse {
+  50% {
+    box-shadow: 0 0 0 5px rgba(79, 209, 197, 0.18), 0 0 14px rgba(79, 209, 197, 0.9);
+  }
+}
+
+/* Selos do cabeçalho: detalhe pequeno ao lado do valor (ex.: "12 abaixo de 100%", "de 445"). */
+.chip-sub {
+  font-size: 11px;
+  color: var(--muted);
+}
+.chip-sub.warn {
+  padding: 1px 6px;
+  border-radius: 8px;
+  background: rgba(229, 193, 90, 0.14);
+  color: #e5c15a;
+}
+.fnode-foot .foot-max {
+  color: var(--muted-2);
+}
+
+/* Somersloops no rodapé do card. */
+.fnode-foot .foot-sloop {
+  color: #b79cf5;
+}
+
+/* Painel do grupo: botão para tirar um card do grupo. */
+.group-cards li {
+  align-items: center;
+}
+.group-cards .group-card-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.group-card-remove {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin: -2px -4px -2px 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.group-card-remove:hover {
+  background: rgba(244, 140, 140, 0.15);
+  color: var(--danger);
+}
+
+/* Fragmentos de energia necessários para o clock acima de 100%. */
+.shard-note {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: -8px;
+  font-size: 11.5px;
+  color: #e5c15a;
+}
+
+/* Botão do cabeçalho que oculta/mostra o resumo do blueprint (painel da esquerda). */
+.summary-toggle {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  margin-left: -6px;
+  border-radius: 8px;
+  color: var(--muted);
+}
+.summary-toggle.on {
+  color: var(--accent);
+  background: rgba(245, 165, 36, 0.1);
+}
+.summary-toggle:not(.on):hover {
+  color: var(--text);
+}
+.summary-toggle.on:hover {
+  background: rgba(245, 165, 36, 0.18);
+}
+/* Barra do blueprint por cima do resumo; abaixo dela, o resumo e o board lado a lado. */
+.bp-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+.bp-canvas {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.summary-title {
+  margin: 2px 2px 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+/* Cabeçalho dos painéis da direita: título à esquerda, Fechar à direita. */
+.card-panel-head {
+  padding: 0 8px 0 16px;
+}
+.card-panel-head h2 {
+  margin-left: 0;
+}
+.card-panel-head .close-btn {
+  gap: 6px;
+  cursor: pointer;
+}
+.card-panel-head .close-btn:hover {
+  background: var(--raised);
+  color: var(--text);
+}
+/* Excluir no fim do painel do card. */
+.panel-delete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: none;
+  min-height: 36px;
+  margin: 4px 0 12px;
+  color: var(--danger);
+}
+.panel-delete:hover {
+  background: rgba(244, 140, 140, 0.12);
+  border-color: rgba(244, 140, 140, 0.4);
+}
+/* Sem erros nem avisos: check verde no canto do board. */
+.problems-badge.ok {
+  padding: 0 8px;
+  border-color: rgba(111, 211, 154, 0.5);
+  background: rgba(20, 48, 34, 0.92);
+  color: var(--ok);
+}
+.problems-badge.ok:hover {
+  background: rgba(26, 62, 44, 0.95);
+  border-color: var(--ok);
+}
+
+/* Conexão: destino/origem (com o ícone do blueprint) e, logo abaixo, a linha de trem. */
+.fnode .node-line.conn-peer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.fnode .conn-peer img,
+.fnode .conn-peer .peer-letter {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.fnode .conn-peer .peer-letter {
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  background: var(--line-3);
+  color: var(--text);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+}
+.fnode .node-train {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  /* A faixa ocupa a largura toda do card (anula o recuo da área) e encosta no divisor. */
+  margin: 4px -8px -6px;
+  padding: 0 10px 0 9px;
+  border-left: 3px solid;
+  background: rgba(0, 0, 0, 0.28);
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.fnode .node-train svg {
+  width: 14px;
+  flex: none;
+}
+.fnode .node-train .node-train-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fnode .node-train .node-train-plat {
+  flex: none;
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+/* Ponteiros das outras pessoas (P2P). */
+.remote-cursor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  /* Acima de tudo no canvas (cards selecionados e grupos sobem até ~1000). */
+  z-index: 100000;
+  pointer-events: none;
+  transform-origin: 0 0;
+  transition: transform 0.08s linear;
+}
+.remote-cursor svg {
+  display: block;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+.remote-cursor-name {
+  position: absolute;
+  left: 14px;
+  top: 3px;
+  display: block;
+  line-height: 15px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  color: #121418;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+/* Quem está em cada blueprint (lista da esquerda). */
+.bp-row-people {
+  display: flex;
+  flex: none;
+  margin-left: 4px;
+}
+.bp-row-people .avatar + .avatar {
+  margin-left: -5px;
+}
+.avatar.xs {
+  width: 18px;
+  height: 18px;
+  font-size: 8px;
+  border: 1.5px solid var(--bg);
+}
+
+/* ---------- Planejador de produção ---------- */
+/* Botão de receitas no header do blueprint, antes do Planejador (mesmo formato do Planejador). */
+.bp-head .recipe-trigger {
+  flex: none;
+  width: auto;
+  max-width: none;
+  margin-left: 10px;
+  padding: 0 8px 0 12px;
+  gap: 7px;
+  border: 1px solid var(--line-4);
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.bp-head .recipe-trigger:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(245, 165, 36, 0.08);
+}
+.planner-btn {
+  flex: none;
+  margin-left: 10px;
+  height: 32px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--line-4);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.planner-btn:hover,
+.planner-btn.on {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(245, 165, 36, 0.08);
+}
+.planner-panel {
+  /* Largura fixa: não muda conforme o que é preenchido. */
+  flex: 0 0 380px;
+  width: 380px;
+  min-width: 0;
+}
+.planner-panel .card-panel-body {
+  gap: 10px;
+}
+.planner-intro {
+  line-height: 1.5;
+}
+.planner-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.planner-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.planner-item {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.planner-item img,
+.planner-check-main img {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.planner-rate {
+  width: 76px;
+  height: 30px;
+  text-align: right;
+}
+.planner-unit {
+  width: 42px;
+}
+.planner-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 220px;
+  overflow-y: auto;
+  margin-right: -4px;
+  padding-right: 4px;
+}
+.planner-list.tall {
+  max-height: 280px;
+}
+.planner-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.planner-check.off .planner-check-main {
+  opacity: 0.45;
+}
+.planner-check-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.planner-check-main:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+.planner-alt .grow {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.planner-limit {
+  width: 96px;
+  height: 28px;
+  font-size: 12px;
+  text-align: right;
+}
+.planner-alt-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.planner-search {
+  flex: 1;
+}
+.planner-foot {
+  flex: none;
+  padding: 12px;
+  border-top: 1px solid var(--line);
+}
+.planner-generate {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+/* Planejador em etapas. */
+.planner-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.planner-step-n {
+  width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  display: inline-grid;
+  place-items: center;
+  background: rgba(245, 165, 36, 0.15);
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 800;
+}
+.planner-sub {
+  margin-top: 2px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.planner-needs {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.planner-need {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.planner-need:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+.planner-need.ext .planner-item,
+.planner-need.ext .planner-need-rate {
+  opacity: 0.5;
+}
+.planner-need-rate {
+  flex: none;
+  color: var(--text-2);
+}
+.planner-ext {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.planner-purity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 0;
+}
+.segmented.sm {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+}
+.segmented.sm button {
+  height: 26px;
+  padding: 0 8px;
+  font-size: 11px;
+}
+.planner-foot {
+  display: flex;
+  gap: 8px;
+}
+.planner-reset {
+  flex: none;
+}
+.planner-generate {
+  flex: 1;
+}
+/* Extração: nós por pureza de cada minério, com o total contra o que a linha precisa. */
+.planner-ores {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.planner-ore {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px;
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.12);
+}
+.planner-ore-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.planner-nodes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.planner-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 4px;
+  border-radius: 6px;
+  background: var(--panel-2);
+}
+.planner-node-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 11px;
+  line-height: 1.3;
+}
+.planner-node-label .mono {
+  font-size: 10px;
+}
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line-3);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.stepper button {
+  width: 24px;
+  height: 24px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+}
+.stepper button:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.08);
+}
+.stepper button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.stepper .mono {
+  min-width: 22px;
+  text-align: center;
+  font-size: 12px;
+}
+.planner-ore-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.planner-ore-total.ok {
+  color: #6fd39a;
+  background: rgba(111, 211, 154, 0.1);
+}
+.planner-ore-total.short {
+  color: #f48c8c;
+  background: rgba(244, 140, 140, 0.1);
+}
+.planner-ore-total.none {
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.03);
+}
+/* Planejador: resultado (sugestão no blueprint) e erro. */
+.planner-result {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  border: 1px solid rgba(245, 165, 36, 0.45);
+  border-radius: 10px;
+  background: rgba(245, 165, 36, 0.07);
+}
+.planner-result-stats {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+  color: var(--text-2);
+}
+.planner-result-stats b {
+  color: var(--text);
+  font-size: 14px;
+}
+.planner-result-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 12px;
+  color: var(--text-2);
+}
+.planner-warn {
+  color: #e5c15a;
+  line-height: 1.45;
+}
+.planner-error {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(244, 140, 140, 0.1);
+  color: #f48c8c;
+  font-size: 12px;
+  line-height: 1.45;
+}
+/* Etapa 4: recursos que pode usar (chips liga/desliga). */
+.planner-opt {
+  margin-top: 2px;
+}
+.planner-raw-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.planner-raw-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 8px 0 4px;
+  border: 1px solid var(--line-3);
+  border-radius: 13px;
+  background: var(--panel-2);
+  color: var(--text);
+  font-size: 11px;
+  cursor: pointer;
+}
+.planner-raw-chip img {
+  width: 18px;
+  height: 18px;
+}
+.planner-raw-chip.off {
+  opacity: 0.4;
+  text-decoration: line-through;
+  background: transparent;
+}
+
+/* ---------- Visualizador da prévia do planejador ---------- */
+.planner-preview {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid rgba(245, 165, 36, 0.55);
+  border-radius: 10px;
+  margin: 6px;
+  overflow: hidden;
+  background: var(--bg);
+}
+.planner-preview-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(245, 165, 36, 0.06);
+}
+.planner-preview-title {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin-right: 8px;
+  min-width: 0;
+}
+.planner-preview-title b {
+  color: var(--accent);
+  font-size: 13px;
+}
+.planner-preview-hint {
+  margin-left: auto;
+}
+.chip.warn {
+  color: #e5c15a;
+  border-color: #4a4020;
+}
+.planner-preview-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+.planner-preview-body .bp-canvas {
+  flex: 1;
+  min-width: 0;
+}
+.planner-preview-foot {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+}
+.planner-insert {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+/* ---------- Receitas alternativas (modal) ---------- */
+.planner-alts-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  background: var(--panel-2);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.planner-alts-link:hover {
+  border-color: var(--line-4);
+}
+.planner-alts-link .grow {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+.planner-alts-link .planner-alts-use {
+  color: var(--accent);
+}
+/* Mesmo formato da janela de receitas, com uma coluna de escolha no fim (Liberada no jogo, nas
+   Configurações do workspace; Usar aqui, no modal do planejador). */
+.alts-modal {
+  height: calc(100vh - 100px);
+}
+.alts-modal .alts-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 0;
+}
+.alts-modal .alts-title h2 {
+  font-size: 16px;
+}
+.alts-modal .recipes-head,
+.alts-settings .recipes-head {
+  border-bottom: 1px solid var(--line);
+}
+.alts-modal .recipes-cols,
+.alts-modal .recipe-row,
+.alts-settings .recipes-cols,
+.alts-settings .recipe-row {
+  grid-template-columns: minmax(220px, 1.1fr) minmax(0, 1.25fr) 22px minmax(0, 1.25fr) 110px;
+}
+.alts-modal .recipes-cols span:last-child,
+.alts-settings .recipes-cols span:last-child {
+  text-align: center;
+}
+.alts-goto {
+  display: block;
+  margin: 12px auto 0;
+  height: 32px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid var(--line-4);
+  background: transparent;
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.alts-goto:hover {
+  color: var(--text);
+  border-color: var(--text-2);
+}
+.recipes-foot .link-btn {
+  padding: 0;
+  font-size: inherit;
+  cursor: pointer;
+}
+/* Nas Configurações do workspace a lista ocupa a área toda (sem moldura de modal). */
+.set-body.wide {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.alts-settings {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line-3);
+  border-radius: 12px;
+  background: #1b1e23;
+  overflow: hidden;
+}
+.alts-settings .recipe-row.unlocked,
+.alts-modal .recipe-row.unlocked {
+  background: rgba(245, 165, 36, 0.04);
+}
+.alt-toggle {
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--line-4);
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.alt-toggle:hover:not(:disabled) {
+  color: var(--text);
+  border-color: var(--text-2);
+}
+.alt-toggle[aria-pressed='true'] {
+  background: #3a2e17;
+  border-color: #6b5220;
+  color: #ffc35c;
+}
+.alt-toggle.use[aria-pressed='true'] {
+  background: #17303a;
+  border-color: #205a6b;
+  color: #6cc8e8;
+}
+.alt-toggle:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* Painel de problemas com um alerta aberto: mais largo, com o detalhe completo. */
+.problems-panel.detail {
+  flex-basis: 440px;
+}
+.problems-detail-body {
+  overflow-y: auto;
+}
+.problems-back {
+  margin-right: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+}
+.problems-back:hover {
+  color: var(--accent);
+}
+
+/* Faixa do trem com problema de transporte (alerta da Verificação no Envia): fundo e ícone na cor do alerta. */
+.fnode .node-train.issue.erro {
+  background: rgba(240, 138, 138, 0.14);
+}
+.fnode .node-train.issue.aviso {
+  background: rgba(245, 198, 107, 0.12);
+}
+.fnode .node-train .node-train-issue {
+  display: flex;
+  flex: none;
+}
+.fnode .node-train.issue.erro .node-train-issue {
+  color: #f08a8a;
+}
+.fnode .node-train.issue.aviso .node-train-issue {
+  color: #f5c66b;
+}
+/* No modal do planejador não há filtro de situação: as máquinas começam sem divisor. */
+.alts-use .filters-group.machines {
+  padding-left: 0;
+  border-left: none;
+}
+
+/* Planejador: pedido de energia (gerador, MW e combustível). */
+.planner-power {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line, rgba(255, 255, 255, 0.06));
+}
+.planner-power-fuel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 26px;
+}
+.planner-power-fuel > .recipe-select {
+  flex: 1;
+  min-width: 0;
+}

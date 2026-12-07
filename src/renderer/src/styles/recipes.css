@@ -1,0 +1,290 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(8, 9, 11, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 72px 16px 16px;
+}
+.recipes {
+  width: 1120px;
+  max-width: 100%;
+  max-height: calc(100vh - 100px);
+  border-radius: 14px;
+  background: #1b1e23;
+  border: 1px solid var(--line-3);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.recipes-head {
+  padding: 14px 16px 12px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.recipes-head h2 {
+  font-size: 16px;
+}
+.recipes-search {
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--accent);
+  background: var(--field-2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  color: var(--muted);
+}
+.recipes-search input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font-size: 14px;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.filter-chip {
+  height: 28px;
+  border-radius: 14px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid var(--line-4);
+  background: transparent;
+  color: var(--text-2);
+}
+.filter-chip.with-icon {
+  padding: 0 10px 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.filter-chip img {
+  width: 20px;
+  height: 20px;
+}
+.filter-chip[aria-pressed='true'] {
+  background: #3a2e17;
+  border-color: #6b5220;
+  color: #ffc35c;
+}
+.filters-sep {
+  width: 1px;
+  height: 18px;
+  background: var(--line-4);
+  margin: 0 4px;
+}/* Lista em colunas: receita | entradas | seta | saídas | adicionar. */
+.recipes-cols,
+.recipe-row {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.1fr) minmax(0, 1.25fr) 22px minmax(0, 1.25fr) 112px;
+  column-gap: 14px;
+  align-items: center;
+}
+.recipes-cols {
+  padding: 8px 24px 6px 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #7d848f;
+}
+.recipes-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px 8px;
+}
+.recipe-row {
+  padding: 10px 8px;
+  border-bottom: 1px solid #262b33;
+}
+.recipe-row:hover {
+  background: #1f2328;
+}
+.recipe-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.recipe-name b {
+  font-size: 13px;
+}
+.recipe-machine {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.recipe-machine img {
+  width: 18px;
+  height: 18px;
+}
+.alt-badge {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent-ink);
+  background: #b79cf5;
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+.recipe-ins,
+.recipe-outs {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+.recipe-arrow {
+  display: flex;
+  justify-content: center;
+}
+.rate-chip {
+  max-width: 100%;
+  height: 36px;
+  border-radius: 7px;
+  background: var(--raised);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 10px 0 4px;
+  font-size: 12px;
+  min-width: 0;
+}
+.rate-chip-icon {
+  width: 30px;
+  height: 30px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+}
+.rate-chip-icon img {
+  width: 30px;
+  height: 30px;
+}
+.rate-chip b {
+  flex: none;
+}
+.rate-chip-name {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--muted);
+}
+.rate-chip.out {
+  background: #2a2619;
+  border: 1px solid #4a3f20;
+}
+.rate-chip.out .rate-chip-name {
+  color: var(--text-2);
+}
+.btn-add-recipe {
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid #6b5220;
+  background: #3a2e17;
+  color: #ffc35c;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.btn-add-recipe:hover:not(:disabled) {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.btn-add-recipe:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.recipes-empty {
+  padding: 32px;
+  text-align: center;
+  color: var(--muted);
+}
+.recipes-foot {
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* Onde buscar: Receita | Produz | Tudo (dentro da caixa de busca). */
+.search-scope {
+  flex: none;
+  display: flex;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 8px;
+  background: #15171b;
+  border: 1px solid var(--line-2);
+}
+.search-scope button {
+  height: 26px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.search-scope button:hover {
+  color: var(--text);
+}
+.search-scope button[aria-checked='true'] {
+  background: #3a2e17;
+  color: #ffc35c;
+}
+
+/* Filtros: [tipo] | [máquinas], cada bloco com a sua própria quebra de linha. */
+.filters {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 0;
+}
+.filters-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.filters-group:first-child {
+  flex: none;
+  padding-right: 12px;
+}
+.filters-group.machines {
+  flex: 1;
+  min-width: 0;
+  padding-left: 12px;
+  border-left: 1px solid var(--line-4);
+}

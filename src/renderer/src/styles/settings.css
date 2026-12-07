@@ -1,0 +1,446 @@
+/* Configurações do app: menu fixo à esquerda + conteúdo */
+.set-screen {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  background: var(--bg);
+}
+.set-nav {
+  width: 220px;
+  flex: none;
+  border-right: 1px solid var(--line);
+  background: var(--panel);
+  padding: 16px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow-y: auto;
+}
+.set-nav-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted-2);
+  padding: 0 10px 10px;
+}
+.set-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--muted);
+  text-align: left;
+  font-size: 13px;
+}
+.set-nav-item:hover {
+  color: var(--text-2);
+  background: rgba(255, 255, 255, 0.03);
+}
+.set-nav-item.active {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.05);
+}
+.set-nav-item.active svg {
+  color: var(--accent);
+}
+.set-body {
+  flex: 1;
+  min-width: 0;
+  overflow-y: auto;
+  padding: 24px 32px;
+}
+.set-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+.set-head h2 {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 20px;
+  font-weight: 600;
+}
+.set-empty {
+  max-width: 720px;
+  border: 1.5px dashed var(--line-3);
+  border-radius: 12px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted-2);
+}
+.set-list {
+  max-width: 720px;
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+  background: var(--panel);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+}
+.set-trash-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+.set-trash-row + .set-trash-row {
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+}
+.set-trash-row .grow {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.set-trash-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  font-size: 13px;
+}
+.set-restore {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.set-group + .set-group {
+  margin-top: 24px;
+}
+.set-group-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted-2);
+  margin: 0 0 8px 2px;
+}
+.set-group-count {
+  font-weight: 500;
+  opacity: 0.7;
+}
+.set-trash-icon {
+  flex: none;
+}
+.set-trash-dot {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  border-radius: 6px;
+}
+.set-trash-letter {
+  background: #3a3f48;
+  color: var(--text-2);
+}
+
+/* Menu em grupos (Workspace, Jogo, Dados). */
+.set-nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.set-nav-group + .set-nav-group {
+  margin-top: 14px;
+}
+.set-nav-group-title {
+  font-size: 10.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted-2);
+  padding: 0 10px 4px;
+}
+
+/* Nome e aparência do workspace. */
+.set-form {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.set-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+  background: var(--panel);
+  font-size: 15px;
+}
+.set-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.set-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-2);
+}
+.set-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.set-color {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  color: var(--accent-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+.set-color[aria-checked='true'] {
+  border-color: var(--text);
+}
+.set-color:hover {
+  filter: brightness(1.1);
+}
+.set-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.set-icon-btn,
+.set-icon-clear {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--line-4);
+  background: transparent;
+  color: var(--text-2);
+  font-size: 12.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.set-icon-btn:hover,
+.set-icon-clear:hover {
+  color: var(--text);
+  border-color: var(--text-2);
+}
+.set-icon-btn img {
+  width: 22px;
+  height: 22px;
+}
+.set-icon-clear {
+  border-color: transparent;
+  color: var(--muted);
+}
+
+/* Versão do jogo: uma opção por versão disponível no app. */
+.set-versions {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.set-version {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.set-version:hover {
+  border-color: var(--line-4);
+}
+.set-version[aria-checked='true'] {
+  border-color: var(--accent);
+}
+.set-version b {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+}
+.set-version-radio {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  border-radius: 50%;
+  border: 2px solid var(--line-4);
+}
+.set-version[aria-checked='true'] .set-version-radio {
+  border-color: var(--accent);
+  background: radial-gradient(circle, var(--accent) 0 4px, transparent 5px);
+}
+.set-version-tag {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--line-2);
+  color: var(--muted);
+}
+.set-version-tag.on {
+  background: rgba(245, 165, 36, 0.15);
+  color: var(--accent);
+}
+.set-note {
+  max-width: 560px;
+  margin-top: 14px;
+}
+.set-version-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.set-version-row > .set-version {
+  flex: 1;
+  min-width: 0;
+}
+.set-version-remove {
+  color: var(--muted);
+}
+.set-version-remove:hover {
+  color: var(--danger, #e5484d);
+}
+.set-version-add {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px dashed var(--line-4);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.set-version-add:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.set-version-add:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+.set-version-add b {
+  font-size: 13.5px;
+}
+.set-version-remove-gap {
+  width: 30px;
+  flex: none;
+}
+.set-version-add {
+  margin-right: 36px;
+}
+/* Idioma: o bloco do arquivo de tradução, abaixo da lista de idiomas. */
+.set-lang-files {
+  margin-top: 28px;
+}
+.set-lang-files .set-note {
+  margin: 0 0 10px 2px;
+}
+
+/* Configurações do app › Versão */
+.set-app-version {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  background: var(--panel);
+}
+.set-app-version b {
+  font-size: 13.5px;
+}
+.set-app-version-logo {
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 10px;
+  background: var(--accent);
+  display: grid;
+  place-items: center;
+}
+.set-app-version-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  padding: 0 14px;
+  border: 1px solid var(--line-4);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.set-app-version-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Progresso da atualização do app (canto inferior direito) */
+.update-progress {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 300;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--line-4);
+  border-radius: 10px;
+  background: var(--panel-2);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  font-size: 12.5px;
+}
+.update-progress-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--line-2);
+  overflow: hidden;
+}
+.update-progress-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.3s;
+}
+.set-app-version-status {
+  font-size: 12.5px;
+}
+.set-app-version-link:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+.set-app-links {
+  display: flex;
+  gap: 8px;
+}

@@ -1,0 +1,7639 @@
+{
+ "versao": "1.2.6",
+ "build": "523335",
+ "fonte": "Docs oficial do Satisfactory (CommunityResources/Docs), en-US e pt-BR, convertido para o formato do FactoryPlan.",
+ "itens": {
+  "BP_ItemDescriptorPortableMiner_C": {
+   "en": "Portable Miner",
+   "pt": "Mineradora portátil",
+   "liquido": false
+  },
+  "Desc_AlienDNACapsule_C": {
+   "en": "Alien DNA Capsule",
+   "pt": "Cápsula de DNA alienígena",
+   "liquido": false
+  },
+  "Desc_AlienPowerFuel_C": {
+   "en": "Alien Power Matrix",
+   "pt": "Matriz de energia alienígena",
+   "liquido": false
+  },
+  "Desc_AlienProtein_C": {
+   "en": "Alien Protein",
+   "pt": "Proteína alienígena",
+   "liquido": false
+  },
+  "Desc_AluminaSolution_C": {
+   "en": "Alumina Solution",
+   "pt": "Solução de Alumina",
+   "liquido": true
+  },
+  "Desc_AluminumCasing_C": {
+   "en": "Aluminum Casing",
+   "pt": "Carcaça de Alumínio",
+   "liquido": false
+  },
+  "Desc_AluminumIngot_C": {
+   "en": "Aluminum Ingot",
+   "pt": "Lingote de Alumínio",
+   "liquido": false
+  },
+  "Desc_AluminumPlateReinforced_C": {
+   "en": "Heat Sink",
+   "pt": "Dissipador de calor",
+   "liquido": false
+  },
+  "Desc_AluminumPlate_C": {
+   "en": "Alclad Aluminum Sheet",
+   "pt": "Chapa de Duralumínio",
+   "liquido": false
+  },
+  "Desc_AluminumScrap_C": {
+   "en": "Aluminum Scrap",
+   "pt": "Fragmentos de Alumínio",
+   "liquido": false
+  },
+  "Desc_Battery_C": {
+   "en": "Battery",
+   "pt": "Bateria",
+   "liquido": false
+  },
+  "Desc_Biofuel_C": {
+   "en": "Solid Biofuel",
+   "pt": "Biocombustível Sólido",
+   "liquido": false
+  },
+  "Desc_Cable_C": {
+   "en": "Cable",
+   "pt": "Cabo",
+   "liquido": false
+  },
+  "Desc_CartridgeChaos_C": {
+   "en": "Turbo Rifle Ammo",
+   "pt": "Munição de fuzil turbo",
+   "liquido": false
+  },
+  "Desc_CartridgeSmartProjectile_C": {
+   "en": "Homing Rifle Ammo",
+   "pt": "Munição guiada de fuzil",
+   "liquido": false
+  },
+  "Desc_CartridgeStandard_C": {
+   "en": "Rifle Ammo",
+   "pt": "Munição de fuzil",
+   "liquido": false
+  },
+  "Desc_Cement_C": {
+   "en": "Concrete",
+   "pt": "Concreto",
+   "liquido": false
+  },
+  "Desc_CircuitBoardHighSpeed_C": {
+   "en": "AI Limiter",
+   "pt": "Limitador de IA",
+   "liquido": false
+  },
+  "Desc_CircuitBoard_C": {
+   "en": "Circuit Board",
+   "pt": "Placa de circuito",
+   "liquido": false
+  },
+  "Desc_Coal_C": {
+   "en": "Coal",
+   "pt": "Carvão",
+   "liquido": false
+  },
+  "Desc_CompactedCoal_C": {
+   "en": "Compacted Coal",
+   "pt": "Carvão compactado",
+   "liquido": false
+  },
+  "Desc_ComputerSuper_C": {
+   "en": "Supercomputer",
+   "pt": "Supercomputador",
+   "liquido": false
+  },
+  "Desc_Computer_C": {
+   "en": "Computer",
+   "pt": "Computador",
+   "liquido": false
+  },
+  "Desc_CoolingSystem_C": {
+   "en": "Cooling System",
+   "pt": "Sistema de refrigeração",
+   "liquido": false
+  },
+  "Desc_CopperDust_C": {
+   "en": "Copper Powder",
+   "pt": "Pó de Cobre",
+   "liquido": false
+  },
+  "Desc_CopperIngot_C": {
+   "en": "Copper Ingot",
+   "pt": "Lingote de Cobre",
+   "liquido": false
+  },
+  "Desc_CopperSheet_C": {
+   "en": "Copper Sheet",
+   "pt": "Chapa de Cobre",
+   "liquido": false
+  },
+  "Desc_CrystalOscillator_C": {
+   "en": "Crystal Oscillator",
+   "pt": "Oscilador de Cristal",
+   "liquido": false
+  },
+  "Desc_CrystalShard_C": {
+   "en": "Power Shard",
+   "pt": "Estilhaço de energia",
+   "liquido": false
+  },
+  "Desc_Crystal_C": {
+   "en": "Blue Power Slug",
+   "pt": "Lesma elétrica azul",
+   "liquido": false
+  },
+  "Desc_Crystal_mk2_C": {
+   "en": "Yellow Power Slug",
+   "pt": "Lesma elétrica amarela",
+   "liquido": false
+  },
+  "Desc_Crystal_mk3_C": {
+   "en": "Purple Power Slug",
+   "pt": "Lesma elétrica roxa",
+   "liquido": false
+  },
+  "Desc_DarkEnergy_C": {
+   "en": "Dark Matter Residue",
+   "pt": "Resíduo de Matéria escura",
+   "liquido": true
+  },
+  "Desc_DarkMatter_C": {
+   "en": "Dark Matter Crystal",
+   "pt": "Cristal de Matéria escura",
+   "liquido": false
+  },
+  "Desc_Diamond_C": {
+   "en": "Diamonds",
+   "pt": "Diamantes",
+   "liquido": false
+  },
+  "Desc_DissolvedSilica_C": {
+   "en": "Dissolved Silica",
+   "pt": "Solução de Sílica",
+   "liquido": true
+  },
+  "Desc_ElectromagneticControlRod_C": {
+   "en": "Electromagnetic Control Rod",
+   "pt": "Barra de controle eletromagnética",
+   "liquido": false
+  },
+  "Desc_Fabric_C": {
+   "en": "Fabric",
+   "pt": "Tecido",
+   "liquido": false
+  },
+  "Desc_FicsiteIngot_C": {
+   "en": "Ficsite Ingot",
+   "pt": "Lingote de Ficsita",
+   "liquido": false
+  },
+  "Desc_FicsiteMesh_C": {
+   "en": "Ficsite Trigon",
+   "pt": "Trígono de Ficsita",
+   "liquido": false
+  },
+  "Desc_FicsoniumFuelRod_C": {
+   "en": "Ficsonium Fuel Rod",
+   "pt": "Barra de combustível de Ficsônio",
+   "liquido": false
+  },
+  "Desc_Ficsonium_C": {
+   "en": "Ficsonium",
+   "pt": "Ficsônio",
+   "liquido": false
+  },
+  "Desc_Filter_C": {
+   "en": "Gas Filter",
+   "pt": "Filtros de gás",
+   "liquido": false
+  },
+  "Desc_FluidCanister_C": {
+   "en": "Empty Canister",
+   "pt": "Recipiente vazio",
+   "liquido": false
+  },
+  "Desc_Fuel_C": {
+   "en": "Packaged Fuel",
+   "pt": "Galão de Combustível",
+   "liquido": false
+  },
+  "Desc_GasTank_C": {
+   "en": "Empty Fluid Tank",
+   "pt": "Tanque de fluidos vazio",
+   "liquido": false
+  },
+  "Desc_GenericBiomass_C": {
+   "en": "Biomass",
+   "pt": "Biomassa",
+   "liquido": false
+  },
+  "Desc_GoldIngot_C": {
+   "en": "Caterium Ingot",
+   "pt": "Lingote de Catério",
+   "liquido": false
+  },
+  "Desc_GunpowderMK2_C": {
+   "en": "Smokeless Powder",
+   "pt": "Pólvora sem Fumaça",
+   "liquido": false
+  },
+  "Desc_Gunpowder_C": {
+   "en": "Black Powder",
+   "pt": "Pólvora",
+   "liquido": false
+  },
+  "Desc_HatcherParts_C": {
+   "en": "Hatcher Remains",
+   "pt": "Restos de Incubador",
+   "liquido": false
+  },
+  "Desc_HazmatFilter_C": {
+   "en": "Iodine-Infused Filter",
+   "pt": "Filtro com infusão de iodo",
+   "liquido": false
+  },
+  "Desc_HeavyOilResidue_C": {
+   "en": "Heavy Oil Residue",
+   "pt": "Resíduo pesado de petróleo",
+   "liquido": true
+  },
+  "Desc_HighSpeedConnector_C": {
+   "en": "High-Speed Connector",
+   "pt": "Conector de alta velocidade",
+   "liquido": false
+  },
+  "Desc_HighSpeedWire_C": {
+   "en": "Quickwire",
+   "pt": "Fio-veloz",
+   "liquido": false
+  },
+  "Desc_HogParts_C": {
+   "en": "Hog Remains",
+   "pt": "Restos de Javali",
+   "liquido": false
+  },
+  "Desc_IonizedFuel_C": {
+   "en": "Ionized Fuel",
+   "pt": "Combustível ionizado",
+   "liquido": true
+  },
+  "Desc_IronIngot_C": {
+   "en": "Iron Ingot",
+   "pt": "Lingote de Ferro",
+   "liquido": false
+  },
+  "Desc_IronPlateReinforced_C": {
+   "en": "Reinforced Iron Plate",
+   "pt": "Chapa de Ferro reforçada",
+   "liquido": false
+  },
+  "Desc_IronPlate_C": {
+   "en": "Iron Plate",
+   "pt": "Chapa de Ferro",
+   "liquido": false
+  },
+  "Desc_IronRod_C": {
+   "en": "Iron Rod",
+   "pt": "Barra de Ferro",
+   "liquido": false
+  },
+  "Desc_IronScrew_C": {
+   "en": "Screws",
+   "pt": "Parafuso",
+   "liquido": false
+  },
+  "Desc_Leaves_C": {
+   "en": "Leaves",
+   "pt": "Folhas",
+   "liquido": false
+  },
+  "Desc_LiquidBiofuel_C": {
+   "en": "Liquid Biofuel",
+   "pt": "Biocombustível líquido",
+   "liquido": true
+  },
+  "Desc_LiquidFuel_C": {
+   "en": "Fuel",
+   "pt": "Combustível",
+   "liquido": true
+  },
+  "Desc_LiquidOil_C": {
+   "en": "Crude Oil",
+   "pt": "Petróleo bruto",
+   "liquido": true
+  },
+  "Desc_LiquidTurboFuel_C": {
+   "en": "Turbofuel",
+   "pt": "Turbocombustível",
+   "liquido": true
+  },
+  "Desc_ModularFrameFused_C": {
+   "en": "Fused Modular Frame",
+   "pt": "Armação modular reforçada",
+   "liquido": false
+  },
+  "Desc_ModularFrameHeavy_C": {
+   "en": "Heavy Modular Frame",
+   "pt": "Armação modular pesada",
+   "liquido": false
+  },
+  "Desc_ModularFrameLightweight_C": {
+   "en": "Radio Control Unit",
+   "pt": "Unidade de controle de rádio",
+   "liquido": false
+  },
+  "Desc_ModularFrame_C": {
+   "en": "Modular Frame",
+   "pt": "Armação modular",
+   "liquido": false
+  },
+  "Desc_MotorLightweight_C": {
+   "en": "Turbo Motor",
+   "pt": "Motor turbo",
+   "liquido": false
+  },
+  "Desc_Motor_C": {
+   "en": "Motor",
+   "pt": "Motor",
+   "liquido": false
+  },
+  "Desc_Mycelia_C": {
+   "en": "Mycelia",
+   "pt": "Micélios",
+   "liquido": false
+  },
+  "Desc_NitricAcid_C": {
+   "en": "Nitric Acid",
+   "pt": "Ácido nítrico",
+   "liquido": true
+  },
+  "Desc_NitrogenGas_C": {
+   "en": "Nitrogen Gas",
+   "pt": "Gás nitrogênio",
+   "liquido": true
+  },
+  "Desc_NobeliskCluster_C": {
+   "en": "Cluster Nobelisk",
+   "pt": "Nobelisco de Fragmentação",
+   "liquido": false
+  },
+  "Desc_NobeliskExplosive_C": {
+   "en": "Nobelisk",
+   "pt": "Nobelisco",
+   "liquido": false
+  },
+  "Desc_NobeliskGas_C": {
+   "en": "Gas Nobelisk",
+   "pt": "Nobelisco Venenoso",
+   "liquido": false
+  },
+  "Desc_NobeliskNuke_C": {
+   "en": "Nuke Nobelisk",
+   "pt": "Nobelisco Atômico",
+   "liquido": false
+  },
+  "Desc_NobeliskShockwave_C": {
+   "en": "Pulse Nobelisk",
+   "pt": "Nobelisco de Pulso",
+   "liquido": false
+  },
+  "Desc_NonFissibleUranium_C": {
+   "en": "Non-Fissile Uranium",
+   "pt": "Urânio não físsil",
+   "liquido": false
+  },
+  "Desc_NuclearFuelRod_C": {
+   "en": "Uranium Fuel Rod",
+   "pt": "Barra de combustível de Urânio",
+   "liquido": false
+  },
+  "Desc_NuclearWaste_C": {
+   "en": "Uranium Waste",
+   "pt": "Lixo de Urânio",
+   "liquido": false
+  },
+  "Desc_OreBauxite_C": {
+   "en": "Bauxite",
+   "pt": "Bauxita",
+   "liquido": false
+  },
+  "Desc_OreCopper_C": {
+   "en": "Copper Ore",
+   "pt": "Minério de Cobre",
+   "liquido": false
+  },
+  "Desc_OreGold_C": {
+   "en": "Caterium Ore",
+   "pt": "Minério de Catério",
+   "liquido": false
+  },
+  "Desc_OreIron_C": {
+   "en": "Iron Ore",
+   "pt": "Minério de Ferro",
+   "liquido": false
+  },
+  "Desc_OreUranium_C": {
+   "en": "Uranium",
+   "pt": "Urânio",
+   "liquido": false
+  },
+  "Desc_PackagedAlumina_C": {
+   "en": "Packaged Alumina Solution",
+   "pt": "Galão de Solução de Alumina",
+   "liquido": false
+  },
+  "Desc_PackagedBiofuel_C": {
+   "en": "Packaged Liquid Biofuel",
+   "pt": "Galão de Biocombustível líquido",
+   "liquido": false
+  },
+  "Desc_PackagedIonizedFuel_C": {
+   "en": "Packaged Ionized Fuel",
+   "pt": "Galão de Combustível ionizado",
+   "liquido": false
+  },
+  "Desc_PackagedNitricAcid_C": {
+   "en": "Packaged Nitric Acid",
+   "pt": "Galão de Ácido nítrico",
+   "liquido": false
+  },
+  "Desc_PackagedNitrogenGas_C": {
+   "en": "Packaged Nitrogen Gas",
+   "pt": "Tanque de Gás nitrogênio",
+   "liquido": false
+  },
+  "Desc_PackagedOilResidue_C": {
+   "en": "Packaged Heavy Oil Residue",
+   "pt": "Barril de Resíduo pesado de petróleo",
+   "liquido": false
+  },
+  "Desc_PackagedOil_C": {
+   "en": "Packaged Oil",
+   "pt": "Barril de Petróleo",
+   "liquido": false
+  },
+  "Desc_PackagedRocketFuel_C": {
+   "en": "Packaged Rocket Fuel",
+   "pt": "Galão de Combustível de foguete",
+   "liquido": false
+  },
+  "Desc_PackagedSulfuricAcid_C": {
+   "en": "Packaged Sulfuric Acid",
+   "pt": "Galão de Ácido sulfúrico",
+   "liquido": false
+  },
+  "Desc_PackagedWater_C": {
+   "en": "Packaged Water",
+   "pt": "Galão de Água",
+   "liquido": false
+  },
+  "Desc_PetroleumCoke_C": {
+   "en": "Petroleum Coke",
+   "pt": "Coque de petróleo",
+   "liquido": false
+  },
+  "Desc_Plastic_C": {
+   "en": "Plastic",
+   "pt": "Plástico",
+   "liquido": false
+  },
+  "Desc_PlutoniumCell_C": {
+   "en": "Encased Plutonium Cell",
+   "pt": "Célula de Plutônio revestida",
+   "liquido": false
+  },
+  "Desc_PlutoniumFuelRod_C": {
+   "en": "Plutonium Fuel Rod",
+   "pt": "Barra de combustível de Plutônio",
+   "liquido": false
+  },
+  "Desc_PlutoniumPellet_C": {
+   "en": "Plutonium Pellet",
+   "pt": "Pastilha de Plutônio",
+   "liquido": false
+  },
+  "Desc_PlutoniumWaste_C": {
+   "en": "Plutonium Waste",
+   "pt": "Lixo de plutônio",
+   "liquido": false
+  },
+  "Desc_PolymerResin_C": {
+   "en": "Polymer Resin",
+   "pt": "Resina de polímero",
+   "liquido": false
+  },
+  "Desc_PressureConversionCube_C": {
+   "en": "Pressure Conversion Cube",
+   "pt": "Cubo de conversão de pressão",
+   "liquido": false
+  },
+  "Desc_QuantumEnergy_C": {
+   "en": "Excited Photonic Matter",
+   "pt": "Matéria fotônica energizada",
+   "liquido": true
+  },
+  "Desc_QuantumOscillator_C": {
+   "en": "Superposition Oscillator",
+   "pt": "Oscilador de superposição",
+   "liquido": false
+  },
+  "Desc_QuartzCrystal_C": {
+   "en": "Quartz Crystal",
+   "pt": "Cristal de Quartzo",
+   "liquido": false
+  },
+  "Desc_RawQuartz_C": {
+   "en": "Raw Quartz",
+   "pt": "Quartzo bruto",
+   "liquido": false
+  },
+  "Desc_Rebar_Explosive_C": {
+   "en": "Explosive Rebar",
+   "pt": "Vergalhão Explosivo",
+   "liquido": false
+  },
+  "Desc_Rebar_Spreadshot_C": {
+   "en": "Shatter Rebar",
+   "pt": "Vergalhão de Estilhaços",
+   "liquido": false
+  },
+  "Desc_Rebar_Stunshot_C": {
+   "en": "Stun Rebar",
+   "pt": "Vergalhão Atordoante",
+   "liquido": false
+  },
+  "Desc_RocketFuel_C": {
+   "en": "Rocket Fuel",
+   "pt": "Combustível de foguete",
+   "liquido": true
+  },
+  "Desc_Rotor_C": {
+   "en": "Rotor",
+   "pt": "Rotor",
+   "liquido": false
+  },
+  "Desc_Rubber_C": {
+   "en": "Rubber",
+   "pt": "Borracha",
+   "liquido": false
+  },
+  "Desc_SAMFluctuator_C": {
+   "en": "SAM Fluctuator",
+   "pt": "Flutuador de MAE",
+   "liquido": false
+  },
+  "Desc_SAMIngot_C": {
+   "en": "Reanimated SAM",
+   "pt": "MAE reanimada",
+   "liquido": false
+  },
+  "Desc_SAM_C": {
+   "en": "SAM",
+   "pt": "MAE",
+   "liquido": false
+  },
+  "Desc_Silica_C": {
+   "en": "Silica",
+   "pt": "Sílica",
+   "liquido": false
+  },
+  "Desc_SingularityCell_C": {
+   "en": "Singularity Cell",
+   "pt": "Célula de singularidade",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_10_C": {
+   "en": "Biochemical Sculptor",
+   "pt": "Escultor bioquímico",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_11_C": {
+   "en": "Ballistic Warp Drive",
+   "pt": "Motor de dobra balístico",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_12_C": {
+   "en": "AI Expansion Server",
+   "pt": "Servidor de expansão de IA",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_1_C": {
+   "en": "Smart Plating",
+   "pt": "Chapa avançada",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_2_C": {
+   "en": "Versatile Framework",
+   "pt": "Estrutura versátil",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_3_C": {
+   "en": "Automated Wiring",
+   "pt": "Fiação automatizada",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_4_C": {
+   "en": "Modular Engine",
+   "pt": "Motor modular",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_5_C": {
+   "en": "Adaptive Control Unit",
+   "pt": "Unidade de controle adaptativa",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_6_C": {
+   "en": "Magnetic Field Generator",
+   "pt": "Gerador de campo magnético",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_7_C": {
+   "en": "Assembly Director System",
+   "pt": "Sistema diretor de montagem",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_8_C": {
+   "en": "Thermal Propulsion Rocket",
+   "pt": "Foguete de propulsão térmica",
+   "liquido": false
+  },
+  "Desc_SpaceElevatorPart_9_C": {
+   "en": "Nuclear Pasta",
+   "pt": "Massa nuclear",
+   "liquido": false
+  },
+  "Desc_SpikedRebar_C": {
+   "en": "Iron Rebar",
+   "pt": "Vergalhão de Ferro",
+   "liquido": false
+  },
+  "Desc_SpitterParts_C": {
+   "en": "Spitter Remains",
+   "pt": "Restos de Cuspidor",
+   "liquido": false
+  },
+  "Desc_Stator_C": {
+   "en": "Stator",
+   "pt": "Estator",
+   "liquido": false
+  },
+  "Desc_SteelIngot_C": {
+   "en": "Steel Ingot",
+   "pt": "Lingote de Aço",
+   "liquido": false
+  },
+  "Desc_SteelPipe_C": {
+   "en": "Steel Pipe",
+   "pt": "Tubulação de Aço",
+   "liquido": false
+  },
+  "Desc_SteelPlateReinforced_C": {
+   "en": "Encased Industrial Beam",
+   "pt": "Viga industrial revestida",
+   "liquido": false
+  },
+  "Desc_SteelPlate_C": {
+   "en": "Steel Beam",
+   "pt": "Viga de Aço",
+   "liquido": false
+  },
+  "Desc_StingerParts_C": {
+   "en": "Stinger Remains",
+   "pt": "Restos de Picador",
+   "liquido": false
+  },
+  "Desc_Stone_C": {
+   "en": "Limestone",
+   "pt": "Calcário",
+   "liquido": false
+  },
+  "Desc_Sulfur_C": {
+   "en": "Sulfur",
+   "pt": "Enxofre",
+   "liquido": false
+  },
+  "Desc_SulfuricAcid_C": {
+   "en": "Sulfuric Acid",
+   "pt": "Ácido sulfúrico",
+   "liquido": true
+  },
+  "Desc_TemporalProcessor_C": {
+   "en": "Neural-Quantum Processor",
+   "pt": "Processador neuroquântico",
+   "liquido": false
+  },
+  "Desc_TimeCrystal_C": {
+   "en": "Time Crystal",
+   "pt": "Cronocristal",
+   "liquido": false
+  },
+  "Desc_TurboFuel_C": {
+   "en": "Packaged Turbofuel",
+   "pt": "Galão de Turbocombustível",
+   "liquido": false
+  },
+  "Desc_UraniumCell_C": {
+   "en": "Encased Uranium Cell",
+   "pt": "Célula de Urânio revestida",
+   "liquido": false
+  },
+  "Desc_Water_C": {
+   "en": "Water",
+   "pt": "Água",
+   "liquido": true
+  },
+  "Desc_Wire_C": {
+   "en": "Wire",
+   "pt": "Fio",
+   "liquido": false
+  },
+  "Desc_Wood_C": {
+   "en": "Wood",
+   "pt": "Madeira",
+   "liquido": false
+  }
+ },
+ "receitas": {
+  "Recipe_AILimiter_C": {
+   "en": "AI Limiter",
+   "pt": "Limitador de IA",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperSheet_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CircuitBoardHighSpeed_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_AlienDNACapsule_C": {
+   "en": "Alien DNA Capsule",
+   "pt": "Cápsula de DNA alienígena",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_AlienProtein_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AlienDNACapsule_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_AlienPowerFuel_C": {
+   "en": "Alien Power Matrix",
+   "pt": "Matriz de energia alienígena",
+   "alternativa": false,
+   "maquina": "Desc_QuantumEncoder_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMFluctuator_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_CrystalShard_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_QuantumOscillator_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_QuantumEnergy_C",
+     "qtd": 24.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AlienPowerFuel_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 24.0
+    }
+   ]
+  },
+  "Recipe_Alternate_AILimiter_Plastic_C": {
+   "en": "Plastic AI Limiter",
+   "pt": "Limitador de IA plástico",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 15.0,
+   "entradas": [
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 30.0
+    },
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 7.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CircuitBoardHighSpeed_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_AdheredIronPlate_C": {
+   "en": "Adhered Iron Plate",
+   "pt": "Chapa de Ferro aderida",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_AlcladCasing_C": {
+   "en": "Alclad Casing",
+   "pt": "Carcaça de Duralumínio",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 15.0
+    }
+   ]
+  },
+  "Recipe_Alternate_AluminumRod_C": {
+   "en": "Aluminum Rod",
+   "pt": "Barra de Alumínio",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronRod_C",
+     "qtd": 7.0
+    }
+   ]
+  },
+  "Recipe_Alternate_AutomatedMiner_C": {
+   "en": "Automated Miner",
+   "pt": "Mineradora automatizada",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "BP_ItemDescriptorPortableMiner_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_BoltedFrame_C": {
+   "en": "Bolted Frame",
+   "pt": "Armação rebitada",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 56.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrame_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Cable_1_C": {
+   "en": "Insulated Cable",
+   "pt": "Cabo isolado",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 9.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Cable_C",
+     "qtd": 20.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Cable_2_C": {
+   "en": "Quickwire Cable",
+   "pt": "Cabo de fio-veloz",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Cable_C",
+     "qtd": 11.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CateriumIngot_Leached_C": {
+   "en": "Leached Caterium Ingot",
+   "pt": "Lingote de Catério lixiviado",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 10.0,
+   "entradas": [
+    {
+     "item": "Desc_OreGold_C",
+     "qtd": 9.0
+    },
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GoldIngot_C",
+     "qtd": 6.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CateriumIngot_Tempered_C": {
+   "en": "Tempered Caterium Ingot",
+   "pt": "Lingote de Catério temperado",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_OreGold_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_PetroleumCoke_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GoldIngot_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CircuitBoard_1_C": {
+   "en": "Silicon Circuit Board",
+   "pt": "Placa de circuito de silício",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperSheet_C",
+     "qtd": 11.0
+    },
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 11.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CircuitBoard_2_C": {
+   "en": "Caterium Circuit Board",
+   "pt": "Placa de circuito de Catério",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 48.0,
+   "entradas": [
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 30.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 7.0
+    }
+   ]
+  },
+  "Recipe_Alternate_ClassicBattery_C": {
+   "en": "Classic Battery",
+   "pt": "Bateria clássica",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_AluminumPlate_C",
+     "qtd": 7.0
+    },
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 8.0
+    },
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Battery_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Coal_1_C": {
+   "en": "Charcoal",
+   "pt": "Carvão vegetal",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_Wood_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Coal_2_C": {
+   "en": "Biocoal",
+   "pt": "Carvão ativado",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_GenericBiomass_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 6.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CoatedCable_C": {
+   "en": "Coated Cable",
+   "pt": "Cabo revestido",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Cable_C",
+     "qtd": 9.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CoatedIronCanister_C": {
+   "en": "Coated Iron Canister",
+   "pt": "Barril de Ferro revestido",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_CopperSheet_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CoatedIronPlate_C": {
+   "en": "Coated Iron Plate",
+   "pt": "Chapa de Ferro revestido",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CokeSteelIngot_C": {
+   "en": "Coke Steel Ingot",
+   "pt": "Lingote de Aço de coque",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 15.0
+    },
+    {
+     "item": "Desc_PetroleumCoke_C",
+     "qtd": 15.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 20.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Computer_1_C": {
+   "en": "Caterium Computer",
+   "pt": "Computador de Catério",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 14.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Computer_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Computer_2_C": {
+   "en": "Crystal Computer",
+   "pt": "Computador de Cristal",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 36.0,
+   "entradas": [
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_CrystalOscillator_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Computer_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Concrete_C": {
+   "en": "Fine Concrete",
+   "pt": "Concreto refinado",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CoolingDevice_C": {
+   "en": "Cooling Device",
+   "pt": "Dispositivo de refrigeração",
+   "alternativa": true,
+   "maquina": "Desc_Blender_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumPlateReinforced_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_Motor_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_NitrogenGas_C",
+     "qtd": 24.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CoolingSystem_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CopperAlloyIngot_C": {
+   "en": "Copper Alloy Ingot",
+   "pt": "Lingote de liga de Cobre",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CopperIngot_Leached_C": {
+   "en": "Leached Copper Ingot",
+   "pt": "Lingote de Cobre lixiviado",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 9.0
+    },
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 22.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CopperIngot_Tempered_C": {
+   "en": "Tempered Copper Ingot",
+   "pt": "Lingote de Cobre temperado",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_PetroleumCoke_C",
+     "qtd": 8.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CopperRotor_C": {
+   "en": "Copper Rotor",
+   "pt": "Rotor de Cobre",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperSheet_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 52.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_CrystalOscillator_C": {
+   "en": "Insulated Crystal Oscillator",
+   "pt": "Oscilador de Cristal revestido",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 32.0,
+   "entradas": [
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 7.0
+    },
+    {
+     "item": "Desc_CircuitBoardHighSpeed_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CrystalOscillator_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_DarkMatter_Crystallization_C": {
+   "en": "Dark Matter Crystallization",
+   "pt": "Cristalização de Matéria escura",
+   "alternativa": true,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_DarkMatter_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_DarkMatter_Trap_C": {
+   "en": "Dark Matter Trap",
+   "pt": "Armadilha de Matéria escura",
+   "alternativa": true,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_TimeCrystal_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_DarkMatter_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Diamond_Cloudy_C": {
+   "en": "Cloudy Diamonds",
+   "pt": "Diamantes turvos",
+   "alternativa": true,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 12.0
+    },
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 24.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Diamond_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Diamond_OilBased_C": {
+   "en": "Oil-Based Diamonds",
+   "pt": "Diamantes derivados de Petróleo",
+   "alternativa": true,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidOil_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Diamond_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Diamond_Petroleum_C": {
+   "en": "Petroleum Diamonds",
+   "pt": "Diamantes de Petróleo",
+   "alternativa": true,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_PetroleumCoke_C",
+     "qtd": 24.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Diamond_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Diamond_Pink_C": {
+   "en": "Pink Diamonds",
+   "pt": "Diamantes rosas",
+   "alternativa": true,
+   "maquina": "Desc_Converter_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 8.0
+    },
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Diamond_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Diamond_Turbo_C": {
+   "en": "Turbo Diamonds",
+   "pt": "Diamantes turbo",
+   "alternativa": true,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 30.0
+    },
+    {
+     "item": "Desc_TurboFuel_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Diamond_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_DilutedFuel_C": {
+   "en": "Diluted Fuel",
+   "pt": "Combustível diluído",
+   "alternativa": true,
+   "maquina": "Desc_Blender_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_Alternate_DilutedPackagedFuel_C": {
+   "en": "Diluted Packaged Fuel",
+   "pt": "Combustível diluído envasado",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_PackagedWater_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Fuel_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_ElectricMotor_C": {
+   "en": "Electric Motor",
+   "pt": "Motor elétrico",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Motor_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_ElectroAluminumScrap_C": {
+   "en": "Electrode Aluminum Scrap",
+   "pt": "Fragmentos de Alumínio por eletrodos",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminaSolution_C",
+     "qtd": 12.0
+    },
+    {
+     "item": "Desc_PetroleumCoke_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumScrap_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 7.0
+    }
+   ]
+  },
+  "Recipe_Alternate_ElectrodeCircuitBoard_C": {
+   "en": "Electrode Circuit Board",
+   "pt": "Placa de circuito de eletrodos",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_PetroleumCoke_C",
+     "qtd": 8.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_ElectromagneticControlRod_1_C": {
+   "en": "Electromagnetic Connection Rod",
+   "pt": "Barra de conexão eletromagnética",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 15.0,
+   "entradas": [
+    {
+     "item": "Desc_Stator_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_HighSpeedConnector_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_EncasedIndustrialBeam_C": {
+   "en": "Encased Industrial Pipe",
+   "pt": "Tubulação industrial revestida",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 15.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelPlateReinforced_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_EnrichedCoal_C": {
+   "en": "Compacted Coal",
+   "pt": "Carvão compactado",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CompactedCoal_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_Alternate_FertileUranium_C": {
+   "en": "Fertile Uranium",
+   "pt": "Urânio fértil",
+   "alternativa": true,
+   "maquina": "Desc_Blender_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_OreUranium_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_NuclearWaste_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_NitricAcid_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NonFissibleUranium_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 8.0
+    }
+   ]
+  },
+  "Recipe_Alternate_FlexibleFramework_C": {
+   "en": "Flexible Framework",
+   "pt": "Estrutura flexível",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_ModularFrame_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_SteelPlate_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 8.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_2_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_FusedWire_C": {
+   "en": "Fused Wire",
+   "pt": "Fio fundido",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 20.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_GoldIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 30.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Gunpowder_1_C": {
+   "en": "Fine Black Powder",
+   "pt": "Pólvora refinada",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_CompactedCoal_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Gunpowder_C",
+     "qtd": 6.0
+    }
+   ]
+  },
+  "Recipe_Alternate_HeatFusedFrame_C": {
+   "en": "Heat-Fused Frame",
+   "pt": "Armação fundida a quente",
+   "alternativa": true,
+   "maquina": "Desc_Blender_C",
+   "tempo": 20.0,
+   "entradas": [
+    {
+     "item": "Desc_ModularFrameHeavy_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 50.0
+    },
+    {
+     "item": "Desc_NitricAcid_C",
+     "qtd": 8.0
+    },
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrameFused_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_HeatSink_1_C": {
+   "en": "Heat Exchanger",
+   "pt": "Permutador de calor",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumPlateReinforced_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_HeavyFlexibleFrame_C": {
+   "en": "Heavy Flexible Frame",
+   "pt": "Armação pesada flexível",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_ModularFrame_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_SteelPlateReinforced_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 104.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrameHeavy_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_HeavyOilResidue_C": {
+   "en": "Heavy Oil Residue",
+   "pt": "Resíduo pesado de petróleo",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidOil_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_PolymerResin_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_HighSpeedConnector_C": {
+   "en": "Silicon High-Speed Connector",
+   "pt": "Conector de alta velocidade de silício",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 40.0,
+   "entradas": [
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 60.0
+    },
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 25.0
+    },
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_HighSpeedConnector_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_HighSpeedWiring_C": {
+   "en": "Automated Speed Wiring",
+   "pt": "Fiação automatizada rápida",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 32.0,
+   "entradas": [
+    {
+     "item": "Desc_Stator_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 40.0
+    },
+    {
+     "item": "Desc_HighSpeedConnector_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_3_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Alternate_IngotIron_C": {
+   "en": "Iron Alloy Ingot",
+   "pt": "Lingote de liga de Ferro",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 8.0
+    },
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 15.0
+    }
+   ]
+  },
+  "Recipe_Alternate_IngotSteel_1_C": {
+   "en": "Solid Steel Ingot",
+   "pt": "Lingote de Aço sólido",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_IngotSteel_2_C": {
+   "en": "Compacted Steel Ingot",
+   "pt": "Lingote de Aço compactado",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_CompactedCoal_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Alternate_InstantPlutoniumCell_C": {
+   "en": "Instant Plutonium Cell",
+   "pt": "Célula de Plutônio instantânea",
+   "alternativa": true,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 120.0,
+   "entradas": [
+    {
+     "item": "Desc_NonFissibleUranium_C",
+     "qtd": 150.0
+    },
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PlutoniumCell_C",
+     "qtd": 20.0
+    }
+   ]
+  },
+  "Recipe_Alternate_InstantScrap_C": {
+   "en": "Instant Scrap",
+   "pt": "Fragmentos instantâneos",
+   "alternativa": true,
+   "maquina": "Desc_Blender_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_OreBauxite_C",
+     "qtd": 15.0
+    },
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumScrap_C",
+     "qtd": 30.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_Alternate_IonizedFuel_Dark_C": {
+   "en": "Dark-Ion Fuel",
+   "pt": "Combustível de íons escuros",
+   "alternativa": true,
+   "maquina": "Desc_Converter_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedRocketFuel_C",
+     "qtd": 12.0
+    },
+    {
+     "item": "Desc_DarkMatter_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IonizedFuel_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_CompactedCoal_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_IronIngot_Basic_C": {
+   "en": "Basic Iron Ingot",
+   "pt": "Lingote de Ferro básico",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 8.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_Alternate_IronIngot_Leached_C": {
+   "en": "Leached Iron Ingot",
+   "pt": "Lingote de Ferro lixiviado",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_Alternate_ModularFrameHeavy_C": {
+   "en": "Heavy Encased Frame",
+   "pt": "Armação pesada revestida",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 64.0,
+   "entradas": [
+    {
+     "item": "Desc_ModularFrame_C",
+     "qtd": 8.0
+    },
+    {
+     "item": "Desc_SteelPlateReinforced_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 36.0
+    },
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 22.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrameHeavy_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_ModularFrame_C": {
+   "en": "Steeled Frame",
+   "pt": "Armação de Aço",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrame_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Motor_1_C": {
+   "en": "Rigor Motor",
+   "pt": "Motor robusto",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 48.0,
+   "entradas": [
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Stator_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_CrystalOscillator_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Motor_C",
+     "qtd": 6.0
+    }
+   ]
+  },
+  "Recipe_Alternate_NuclearFuelRod_1_C": {
+   "en": "Uranium Fuel Unit",
+   "pt": "Unidade de combustível de Urânio",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 300.0,
+   "entradas": [
+    {
+     "item": "Desc_UraniumCell_C",
+     "qtd": 100.0
+    },
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_CrystalOscillator_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NuclearFuelRod_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_OCSupercomputer_C": {
+   "en": "OC Supercomputer",
+   "pt": "Supercomputador OC",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 20.0,
+   "entradas": [
+    {
+     "item": "Desc_ModularFrameLightweight_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_CoolingSystem_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ComputerSuper_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_PlasticSmartPlating_C": {
+   "en": "Plastic Smart Plating",
+   "pt": "Chapa avançada plástica",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_1_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Plastic_1_C": {
+   "en": "Recycled Plastic",
+   "pt": "Plástico reciclado",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Alternate_PlutoniumFuelUnit_C": {
+   "en": "Plutonium Fuel Unit",
+   "pt": "Unidade de combustível de Plutônio",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 120.0,
+   "entradas": [
+    {
+     "item": "Desc_PlutoniumCell_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_PressureConversionCube_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PlutoniumFuelRod_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_PolyesterFabric_C": {
+   "en": "Polyester Fabric",
+   "pt": "Tecido de poliéster",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_PolymerResin_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Fabric_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_PolymerResin_C": {
+   "en": "Polymer Resin",
+   "pt": "Resina de polímero",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidOil_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PolymerResin_C",
+     "qtd": 13.0
+    },
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_PureCateriumIngot_C": {
+   "en": "Pure Caterium Ingot",
+   "pt": "Lingote de Catério puro",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 5.0,
+   "entradas": [
+    {
+     "item": "Desc_OreGold_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GoldIngot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_PureCopperIngot_C": {
+   "en": "Pure Copper Ingot",
+   "pt": "Lingote de Cobre puro",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 15.0
+    }
+   ]
+  },
+  "Recipe_Alternate_PureIronIngot_C": {
+   "en": "Pure Iron Ingot",
+   "pt": "Lingote de Ferro puro",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 7.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 13.0
+    }
+   ]
+  },
+  "Recipe_Alternate_PureQuartzCrystal_C": {
+   "en": "Pure Quartz Crystal",
+   "pt": "Cristal de Quartzo puro",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 9.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 7.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Quartz_Fused_C": {
+   "en": "Fused Quartz Crystal",
+   "pt": "Cristal de Quartzo fundido",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 20.0,
+   "entradas": [
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 25.0
+    },
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 18.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Quartz_Purified_C": {
+   "en": "Quartz Purification",
+   "pt": "Purificação de Quartzo",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 24.0
+    },
+    {
+     "item": "Desc_NitricAcid_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 15.0
+    },
+    {
+     "item": "Desc_DissolvedSilica_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Quickwire_C": {
+   "en": "Fused Quickwire",
+   "pt": "Fio-veloz fundido",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_GoldIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Alternate_RadioControlSystem_C": {
+   "en": "Radio Control System",
+   "pt": "Sistema de controle de rádio",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 40.0,
+   "entradas": [
+    {
+     "item": "Desc_CrystalOscillator_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 60.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 30.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrameLightweight_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_RadioControlUnit_1_C": {
+   "en": "Radio Connection Unit",
+   "pt": "Unidade de conexão de rádio",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumPlateReinforced_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_HighSpeedConnector_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrameLightweight_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_RecycledRubber_C": {
+   "en": "Recycled Rubber",
+   "pt": "Borracha reciclada",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Alternate_ReinforcedIronPlate_1_C": {
+   "en": "Bolted Iron Plate",
+   "pt": "Chapa de Ferro rebitada",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 18.0
+    },
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 50.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_ReinforcedIronPlate_2_C": {
+   "en": "Stitched Iron Plate",
+   "pt": "Chapa de Ferro soldada",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 32.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_RocketFuel_Nitro_C": {
+   "en": "Nitro Rocket Fuel",
+   "pt": "Combustível de foguete nitro",
+   "alternativa": true,
+   "maquina": "Desc_Blender_C",
+   "tempo": 2.4,
+   "entradas": [
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_NitrogenGas_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_RocketFuel_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_CompactedCoal_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Rotor_C": {
+   "en": "Steel Rotor",
+   "pt": "Rotor de Aço",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_RubberConcrete_C": {
+   "en": "Rubber Concrete",
+   "pt": "Concreto de borracha",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 9.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Screw_2_C": {
+   "en": "Steel Screws",
+   "pt": "Parafuso de Aço",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelPlate_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 52.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Screw_C": {
+   "en": "Cast Screws",
+   "pt": "Parafuso fundido",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 20.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Silica_C": {
+   "en": "Cheap Silica",
+   "pt": "Sílica barata",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 7.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Silica_Distilled_C": {
+   "en": "Distilled Silica",
+   "pt": "Sílica destilada",
+   "alternativa": true,
+   "maquina": "Desc_Blender_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_DissolvedSilica_C",
+     "qtd": 12.0
+    },
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 27.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 8.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SloppyAlumina_C": {
+   "en": "Sloppy Alumina",
+   "pt": "Alumina ineficiente",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_OreBauxite_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminaSolution_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Stator_C": {
+   "en": "Quickwire Stator",
+   "pt": "Estator de fio-veloz",
+   "alternativa": true,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 15.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 15.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Stator_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SteamedCopperSheet_C": {
+   "en": "Steamed Copper Sheet",
+   "pt": "Chapa de Cobre a vapor",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CopperSheet_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SteelBeam_Aluminum_C": {
+   "en": "Aluminum Beam",
+   "pt": "Viga de Alumínio",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelPlate_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SteelBeam_Molded_C": {
+   "en": "Molded Beam",
+   "pt": "Viga moldada",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 24.0
+    },
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 16.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelPlate_C",
+     "qtd": 9.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SteelCanister_C": {
+   "en": "Steel Canister",
+   "pt": "Barril de Aço",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SteelCastedPlate_C": {
+   "en": "Steel Cast Plate",
+   "pt": "Chapa de Aço fundido",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SteelPipe_Iron_C": {
+   "en": "Iron Pipe",
+   "pt": "Tubulação de Ferro",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SteelPipe_Molded_C": {
+   "en": "Molded Steel Pipe",
+   "pt": "Tubulação de Aço moldada",
+   "alternativa": true,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SteelRod_C": {
+   "en": "Steel Rod",
+   "pt": "Barra de Aço",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 5.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronRod_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Alternate_SuperStateComputer_C": {
+   "en": "Super-State Computer",
+   "pt": "Computador em superestado",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 25.0,
+   "entradas": [
+    {
+     "item": "Desc_Computer_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Battery_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 25.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ComputerSuper_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Alternate_TurboBlendFuel_C": {
+   "en": "Turbo Blend Fuel",
+   "pt": "Turbocombustível misturado",
+   "alternativa": true,
+   "maquina": "Desc_Blender_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_PetroleumCoke_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidTurboFuel_C",
+     "qtd": 6.0
+    }
+   ]
+  },
+  "Recipe_Alternate_TurboHeavyFuel_C": {
+   "en": "Turbo Heavy Fuel",
+   "pt": "Turbocombustível pesado",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_CompactedCoal_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidTurboFuel_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Alternate_TurboMotor_1_C": {
+   "en": "Turbo Electric Motor",
+   "pt": "Motor turbo elétrico",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 64.0,
+   "entradas": [
+    {
+     "item": "Desc_Motor_C",
+     "qtd": 7.0
+    },
+    {
+     "item": "Desc_ModularFrameLightweight_C",
+     "qtd": 9.0
+    },
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 7.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_MotorLightweight_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Alternate_TurboPressureMotor_C": {
+   "en": "Turbo Pressure Motor",
+   "pt": "Motor turbo de pressão",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 32.0,
+   "entradas": [
+    {
+     "item": "Desc_Motor_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_PressureConversionCube_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_PackagedNitrogenGas_C",
+     "qtd": 24.0
+    },
+    {
+     "item": "Desc_Stator_C",
+     "qtd": 8.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_MotorLightweight_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Turbofuel_C": {
+   "en": "Turbofuel",
+   "pt": "Turbocombustível",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_CompactedCoal_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidTurboFuel_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_Alternate_UraniumCell_1_C": {
+   "en": "Infused Uranium Cell",
+   "pt": "Célula de Urânio infundida",
+   "alternativa": true,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_OreUranium_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 15.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_UraniumCell_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Alternate_WetConcrete_C": {
+   "en": "Wet Concrete",
+   "pt": "Concreto hidratado",
+   "alternativa": true,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Wire_1_C": {
+   "en": "Iron Wire",
+   "pt": "Fio de Ferro",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 9.0
+    }
+   ]
+  },
+  "Recipe_Alternate_Wire_2_C": {
+   "en": "Caterium Wire",
+   "pt": "Fio de Catério",
+   "alternativa": true,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_GoldIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 8.0
+    }
+   ]
+  },
+  "Recipe_AluminaSolution_C": {
+   "en": "Alumina Solution",
+   "pt": "Solução de Alumina",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_OreBauxite_C",
+     "qtd": 12.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 18.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminaSolution_C",
+     "qtd": 12.0
+    },
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_AluminumCasing_C": {
+   "en": "Aluminum Casing",
+   "pt": "Carcaça de Alumínio",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_AluminumScrap_C": {
+   "en": "Aluminum Scrap",
+   "pt": "Fragmentos de Alumínio",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminaSolution_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumScrap_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_AluminumSheet_C": {
+   "en": "Alclad Aluminum Sheet",
+   "pt": "Chapa de Duralumínio",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumPlate_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Battery_C": {
+   "en": "Battery",
+   "pt": "Bateria",
+   "alternativa": false,
+   "maquina": "Desc_Blender_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 2.5
+    },
+    {
+     "item": "Desc_AluminaSolution_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Battery_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 1.5
+    }
+   ]
+  },
+  "Recipe_Bauxite_Caterium_C": {
+   "en": "Bauxite (Caterium)",
+   "pt": "Bauxita (Catério)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_OreGold_C",
+     "qtd": 15.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_OreBauxite_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Bauxite_Copper_C": {
+   "en": "Bauxite (Copper)",
+   "pt": "Bauxita (Cobre)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 18.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_OreBauxite_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Biofuel_C": {
+   "en": "Solid Biofuel",
+   "pt": "Biocombustível Sólido",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_GenericBiomass_C",
+     "qtd": 8.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Biofuel_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Biomass_AlienProtein_C": {
+   "en": "Biomass (Alien Protein)",
+   "pt": "Biomassa (proteína alienígena)",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_AlienProtein_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GenericBiomass_C",
+     "qtd": 100.0
+    }
+   ]
+  },
+  "Recipe_Biomass_Leaves_C": {
+   "en": "Biomass (Leaves)",
+   "pt": "Biomassa (folhas)",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 5.0,
+   "entradas": [
+    {
+     "item": "Desc_Leaves_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GenericBiomass_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_Biomass_Mycelia_C": {
+   "en": "Biomass (Mycelia)",
+   "pt": "Biomassa (micélios)",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_Mycelia_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GenericBiomass_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_Biomass_Wood_C": {
+   "en": "Biomass (Wood)",
+   "pt": "Biomassa (madeira)",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_Wood_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GenericBiomass_C",
+     "qtd": 20.0
+    }
+   ]
+  },
+  "Recipe_Cable_C": {
+   "en": "Cable",
+   "pt": "Cabo",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Cable_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_CartridgeChaos_C": {
+   "en": "Turbo Rifle Ammo",
+   "pt": "Munição de fuzil turbo",
+   "alternativa": false,
+   "maquina": "Desc_Blender_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_CartridgeStandard_C",
+     "qtd": 25.0
+    },
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_LiquidTurboFuel_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CartridgeChaos_C",
+     "qtd": 50.0
+    }
+   ]
+  },
+  "Recipe_CartridgeChaos_Packaged_C": {
+   "en": "Turbo Rifle Ammo",
+   "pt": "Munição de fuzil turbo",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_CartridgeStandard_C",
+     "qtd": 25.0
+    },
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_TurboFuel_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CartridgeChaos_C",
+     "qtd": 50.0
+    }
+   ]
+  },
+  "Recipe_CartridgeSmart_C": {
+   "en": "Homing Rifle Ammo",
+   "pt": "Munição guiada de fuzil",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_CartridgeStandard_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_HighSpeedConnector_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CartridgeSmartProjectile_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_Cartridge_C": {
+   "en": "Rifle Ammo",
+   "pt": "Munição de fuzil",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperSheet_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_GunpowderMK2_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CartridgeStandard_C",
+     "qtd": 15.0
+    }
+   ]
+  },
+  "Recipe_Caterium_Copper_C": {
+   "en": "Caterium Ore (Copper)",
+   "pt": "Minério de Catério (Cobre)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 15.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_OreGold_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Caterium_Quartz_C": {
+   "en": "Caterium Ore (Quartz)",
+   "pt": "Minério de Catério (Quartzo)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_OreGold_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_CircuitBoard_C": {
+   "en": "Circuit Board",
+   "pt": "Placa de circuito",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperSheet_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Coal_Iron_C": {
+   "en": "Coal (Iron)",
+   "pt": "Carvão (Ferro)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 18.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Coal_Limestone_C": {
+   "en": "Coal (Limestone)",
+   "pt": "Carvão (Calcário)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 36.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_ComputerSuper_C": {
+   "en": "Supercomputer",
+   "pt": "Supercomputador",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 32.0,
+   "entradas": [
+    {
+     "item": "Desc_Computer_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_CircuitBoardHighSpeed_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_HighSpeedConnector_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 28.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ComputerSuper_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Computer_C": {
+   "en": "Computer",
+   "pt": "Computador",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_Cable_C",
+     "qtd": 8.0
+    },
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 16.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Computer_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Concrete_C": {
+   "en": "Concrete",
+   "pt": "Concreto",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_CoolingSystem_C": {
+   "en": "Cooling System",
+   "pt": "Sistema de refrigeração",
+   "alternativa": false,
+   "maquina": "Desc_Blender_C",
+   "tempo": 10.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumPlateReinforced_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_NitrogenGas_C",
+     "qtd": 25.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CoolingSystem_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_CopperDust_C": {
+   "en": "Copper Powder",
+   "pt": "Pó de Cobre",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 30.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CopperDust_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_CopperSheet_C": {
+   "en": "Copper Sheet",
+   "pt": "Chapa de Cobre",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CopperSheet_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Copper_Quartz_C": {
+   "en": "Copper Ore (Quartz)",
+   "pt": "Minério de Cobre (Quartzo)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Copper_Sulfur_C": {
+   "en": "Copper Ore (Sulfur)",
+   "pt": "Minério de Cobre (Enxofre)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_CrystalOscillator_C": {
+   "en": "Crystal Oscillator",
+   "pt": "Oscilador de Cristal",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 120.0,
+   "entradas": [
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 36.0
+    },
+    {
+     "item": "Desc_Cable_C",
+     "qtd": 28.0
+    },
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CrystalOscillator_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_DarkEnergy_C": {
+   "en": "Dark Matter Residue",
+   "pt": "Resíduo de Matéria escura",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_DarkMatter_C": {
+   "en": "Dark Matter Crystal",
+   "pt": "Cristal de Matéria escura",
+   "alternativa": false,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_Diamond_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_DarkMatter_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Diamond_C": {
+   "en": "Diamonds",
+   "pt": "Diamantes",
+   "alternativa": false,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Diamond_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_ElectromagneticControlRod_C": {
+   "en": "Electromagnetic Control Rod",
+   "pt": "Barra de controle eletromagnética",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 30.0,
+   "entradas": [
+    {
+     "item": "Desc_Stator_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_CircuitBoardHighSpeed_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_EncasedIndustrialBeam_C": {
+   "en": "Encased Industrial Beam",
+   "pt": "Viga industrial revestida",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 10.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelPlate_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelPlateReinforced_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Fabric_C": {
+   "en": "Fabric",
+   "pt": "Tecido",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_Mycelia_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_GenericBiomass_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Fabric_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_FicsiteIngot_AL_C": {
+   "en": "Ficsite Ingot (Aluminum)",
+   "pt": "Lingote de Ficsita (Alumínio)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_FicsiteIngot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_FicsiteIngot_CAT_C": {
+   "en": "Ficsite Ingot (Caterium)",
+   "pt": "Lingote de Ficsita (Catério)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_GoldIngot_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_FicsiteIngot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_FicsiteIngot_Iron_C": {
+   "en": "Ficsite Ingot (Iron)",
+   "pt": "Lingote de Ficsita (Ferro)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 24.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_FicsiteIngot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_FicsiteMesh_C": {
+   "en": "Ficsite Trigon",
+   "pt": "Trígono de Ficsita",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_FicsiteIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_FicsiteMesh_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_FicsoniumFuelRod_C": {
+   "en": "Ficsonium Fuel Rod",
+   "pt": "Barra de combustível de Ficsônio",
+   "alternativa": false,
+   "maquina": "Desc_QuantumEncoder_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_Ficsonium_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FicsiteMesh_C",
+     "qtd": 40.0
+    },
+    {
+     "item": "Desc_QuantumEnergy_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_FicsoniumFuelRod_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 20.0
+    }
+   ]
+  },
+  "Recipe_Ficsonium_C": {
+   "en": "Ficsonium",
+   "pt": "Ficsônio",
+   "alternativa": false,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_PlutoniumWaste_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_SingularityCell_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Ficsonium_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_FilterGasMask_C": {
+   "en": "Gas Filter",
+   "pt": "Filtros de gás",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_Fabric_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Filter_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_FilterHazmat_C": {
+   "en": "Iodine-Infused Filter",
+   "pt": "Filtro com infusão de iodo",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_Filter_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 8.0
+    },
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_HazmatFilter_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_FluidCanister_C": {
+   "en": "Empty Canister",
+   "pt": "Recipiente vazio",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Fuel_C": {
+   "en": "Packaged Fuel",
+   "pt": "Galão de Combustível",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Fuel_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_FusedModularFrame_C": {
+   "en": "Fused Modular Frame",
+   "pt": "Armação modular reforçada",
+   "alternativa": false,
+   "maquina": "Desc_Blender_C",
+   "tempo": 40.0,
+   "entradas": [
+    {
+     "item": "Desc_ModularFrameHeavy_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 50.0
+    },
+    {
+     "item": "Desc_NitrogenGas_C",
+     "qtd": 25.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrameFused_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_GasTank_C": {
+   "en": "Empty Fluid Tank",
+   "pt": "Tanque de fluidos vazio",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GasTank_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_GunpowderMK2_C": {
+   "en": "Smokeless Powder",
+   "pt": "Pólvora sem Fumaça",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_Gunpowder_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GunpowderMK2_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Gunpowder_C": {
+   "en": "Black Powder",
+   "pt": "Pólvora",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Gunpowder_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_HeatSink_C": {
+   "en": "Heat Sink",
+   "pt": "Dissipador de calor",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumPlate_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_CopperSheet_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumPlateReinforced_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_HighSpeedConnector_C": {
+   "en": "High-Speed Connector",
+   "pt": "Conector de alta velocidade",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 16.0,
+   "entradas": [
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 56.0
+    },
+    {
+     "item": "Desc_Cable_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_HighSpeedConnector_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_IngotAluminum_C": {
+   "en": "Aluminum Ingot",
+   "pt": "Lingote de Alumínio",
+   "alternativa": false,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumScrap_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_IngotCaterium_C": {
+   "en": "Caterium Ingot",
+   "pt": "Lingote de Catério",
+   "alternativa": false,
+   "maquina": "Desc_SmelterMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_OreGold_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_GoldIngot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_IngotCopper_C": {
+   "en": "Copper Ingot",
+   "pt": "Lingote de Cobre",
+   "alternativa": false,
+   "maquina": "Desc_SmelterMk1_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_OreCopper_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_IngotIron_C": {
+   "en": "Iron Ingot",
+   "pt": "Lingote de Ferro",
+   "alternativa": false,
+   "maquina": "Desc_SmelterMk1_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_IngotSAM_C": {
+   "en": "Reanimated SAM",
+   "pt": "MAE reanimada",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_SAM_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_IngotSteel_C": {
+   "en": "Steel Ingot",
+   "pt": "Lingote de Aço",
+   "alternativa": false,
+   "maquina": "Desc_FoundryMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_IonizedFuel_C": {
+   "en": "Ionized Fuel",
+   "pt": "Combustível ionizado",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_RocketFuel_C",
+     "qtd": 16.0
+    },
+    {
+     "item": "Desc_CrystalShard_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IonizedFuel_C",
+     "qtd": 16.0
+    },
+    {
+     "item": "Desc_CompactedCoal_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_IronPlateReinforced_C": {
+   "en": "Reinforced Iron Plate",
+   "pt": "Chapa de Ferro reforçada",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_IronPlate_C": {
+   "en": "Iron Plate",
+   "pt": "Chapa de Ferro",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_IronRod_C": {
+   "en": "Iron Rod",
+   "pt": "Barra de Ferro",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_IronIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronRod_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Iron_Limestone_C": {
+   "en": "Iron Ore (Limestone)",
+   "pt": "Minério de Ferro (Calcário)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 24.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Limestone_Sulfur_C": {
+   "en": "Limestone (Sulfur)",
+   "pt": "Calcário (Enxofre)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Stone_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_LiquidBiofuel_C": {
+   "en": "Liquid Biofuel",
+   "pt": "Biocombustível líquido",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_Biofuel_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidBiofuel_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_LiquidFuel_C": {
+   "en": "Fuel",
+   "pt": "Combustível",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidOil_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_PolymerResin_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_ModularFrameHeavy_C": {
+   "en": "Heavy Modular Frame",
+   "pt": "Armação modular pesada",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 30.0,
+   "entradas": [
+    {
+     "item": "Desc_ModularFrame_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_SteelPlateReinforced_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 120.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrameHeavy_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_ModularFrame_C": {
+   "en": "Modular Frame",
+   "pt": "Armação modular",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_IronRod_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrame_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_MotorTurbo_C": {
+   "en": "Turbo Motor",
+   "pt": "Motor turbo",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 32.0,
+   "entradas": [
+    {
+     "item": "Desc_CoolingSystem_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_ModularFrameLightweight_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Motor_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 24.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_MotorLightweight_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Motor_C": {
+   "en": "Motor",
+   "pt": "Motor",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Stator_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Motor_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_NitricAcid_C": {
+   "en": "Nitric Acid",
+   "pt": "Ácido nítrico",
+   "alternativa": false,
+   "maquina": "Desc_Blender_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_NitrogenGas_C",
+     "qtd": 12.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NitricAcid_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Nitrogen_Bauxite_C": {
+   "en": "Nitrogen Gas (Bauxite)",
+   "pt": "Gás nitrogênio (Bauxita)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_OreBauxite_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NitrogenGas_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Nitrogen_Caterium_C": {
+   "en": "Nitrogen Gas (Caterium)",
+   "pt": "Gás nitrogênio (Catério)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_OreGold_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NitrogenGas_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_NobeliskCluster_C": {
+   "en": "Cluster Nobelisk",
+   "pt": "Nobelisco de Fragmentação",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_NobeliskExplosive_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_GunpowderMK2_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NobeliskCluster_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_NobeliskGas_C": {
+   "en": "Gas Nobelisk",
+   "pt": "Nobelisco Venenoso",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_NobeliskExplosive_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_GenericBiomass_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NobeliskGas_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_NobeliskNuke_C": {
+   "en": "Nuke Nobelisk",
+   "pt": "Nobelisco Atômico",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 120.0,
+   "entradas": [
+    {
+     "item": "Desc_NobeliskExplosive_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_UraniumCell_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_GunpowderMK2_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_CircuitBoardHighSpeed_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NobeliskNuke_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_NobeliskShockwave_C": {
+   "en": "Pulse Nobelisk",
+   "pt": "Nobelisco de Pulso",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_NobeliskExplosive_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_CrystalOscillator_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NobeliskShockwave_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_Nobelisk_C": {
+   "en": "Nobelisk",
+   "pt": "Nobelisco",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_Gunpowder_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NobeliskExplosive_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_NonFissileUranium_C": {
+   "en": "Non-Fissile Uranium",
+   "pt": "Urânio não físsil",
+   "alternativa": false,
+   "maquina": "Desc_Blender_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_NuclearWaste_C",
+     "qtd": 15.0
+    },
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_NitricAcid_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NonFissibleUranium_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 6.0
+    }
+   ]
+  },
+  "Recipe_NuclearFuelRod_C": {
+   "en": "Uranium Fuel Rod",
+   "pt": "Barra de combustível de Urânio",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 150.0,
+   "entradas": [
+    {
+     "item": "Desc_UraniumCell_C",
+     "qtd": 50.0
+    },
+    {
+     "item": "Desc_SteelPlateReinforced_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NuclearFuelRod_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_PackagedAlumina_C": {
+   "en": "Packaged Alumina Solution",
+   "pt": "Galão de Solução de Alumina",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminaSolution_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedAlumina_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_PackagedBiofuel_C": {
+   "en": "Packaged Liquid Biofuel",
+   "pt": "Galão de Biocombustível líquido",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidBiofuel_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedBiofuel_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_PackagedCrudeOil_C": {
+   "en": "Packaged Oil",
+   "pt": "Barril de Petróleo",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidOil_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedOil_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_PackagedIonizedFuel_C": {
+   "en": "Packaged Ionized Fuel",
+   "pt": "Galão de Combustível ionizado",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_IonizedFuel_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_GasTank_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedIonizedFuel_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_PackagedNitricAcid_C": {
+   "en": "Packaged Nitric Acid",
+   "pt": "Galão de Ácido nítrico",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_NitricAcid_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_GasTank_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedNitricAcid_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_PackagedNitrogen_C": {
+   "en": "Packaged Nitrogen Gas",
+   "pt": "Tanque de Gás nitrogênio",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_NitrogenGas_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_GasTank_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedNitrogenGas_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_PackagedOilResidue_C": {
+   "en": "Packaged Heavy Oil Residue",
+   "pt": "Barril de Resíduo pesado de petróleo",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedOilResidue_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_PackagedRocketFuel_C": {
+   "en": "Packaged Rocket Fuel",
+   "pt": "Galão de Combustível de foguete",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_RocketFuel_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_GasTank_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedRocketFuel_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_PackagedSulfuricAcid_C": {
+   "en": "Packaged Sulfuric Acid",
+   "pt": "Galão de Ácido sulfúrico",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedSulfuricAcid_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_PackagedTurboFuel_C": {
+   "en": "Packaged Turbofuel",
+   "pt": "Galão de Turbocombustível",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidTurboFuel_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_TurboFuel_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_PackagedWater_C": {
+   "en": "Packaged Water",
+   "pt": "Galão de Água",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_Water_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PackagedWater_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_PetroleumCoke_C": {
+   "en": "Petroleum Coke",
+   "pt": "Coque de petróleo",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PetroleumCoke_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Plastic_C": {
+   "en": "Plastic",
+   "pt": "Plástico",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidOil_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_PlutoniumCell_C": {
+   "en": "Encased Plutonium Cell",
+   "pt": "Célula de Plutônio revestida",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_PlutoniumPellet_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PlutoniumCell_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_PlutoniumFuelRod_C": {
+   "en": "Plutonium Fuel Rod",
+   "pt": "Barra de combustível de Plutônio",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 240.0,
+   "entradas": [
+    {
+     "item": "Desc_PlutoniumCell_C",
+     "qtd": 30.0
+    },
+    {
+     "item": "Desc_SteelPlate_C",
+     "qtd": 18.0
+    },
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_AluminumPlateReinforced_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PlutoniumFuelRod_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Plutonium_C": {
+   "en": "Plutonium Pellet",
+   "pt": "Pastilha de Plutônio",
+   "alternativa": false,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_NonFissibleUranium_C",
+     "qtd": 100.0
+    },
+    {
+     "item": "Desc_NuclearWaste_C",
+     "qtd": 25.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PlutoniumPellet_C",
+     "qtd": 30.0
+    }
+   ]
+  },
+  "Recipe_PowerCrystalShard_1_C": {
+   "en": "Power Shard (1)",
+   "pt": "Estilhaço de energia (1)",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_Crystal_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CrystalShard_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_PowerCrystalShard_2_C": {
+   "en": "Power Shard (2)",
+   "pt": "Estilhaço de energia (2)",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_Crystal_mk2_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CrystalShard_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_PowerCrystalShard_3_C": {
+   "en": "Power Shard (5)",
+   "pt": "Estilhaço de energia (5)",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_Crystal_mk3_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CrystalShard_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_PressureConversionCube_C": {
+   "en": "Pressure Conversion Cube",
+   "pt": "Cubo de conversão de pressão",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_ModularFrameFused_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_ModularFrameLightweight_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_PressureConversionCube_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Protein_Crab_C": {
+   "en": "Hatcher Protein",
+   "pt": "Proteína de Incubador",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_HatcherParts_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AlienProtein_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Protein_Hog_C": {
+   "en": "Hog Protein",
+   "pt": "Proteína de Javali",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_HogParts_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AlienProtein_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Protein_Spitter_C": {
+   "en": "Spitter Protein",
+   "pt": "Proteína de Cuspidor",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_SpitterParts_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AlienProtein_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Protein_Stinger_C": {
+   "en": "Stinger Protein",
+   "pt": "Proteína de Picador",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_StingerParts_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AlienProtein_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_PureAluminumIngot_C": {
+   "en": "Pure Aluminum Ingot",
+   "pt": "Lingote de Alumínio puro",
+   "alternativa": true,
+   "maquina": "Desc_SmelterMk1_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumScrap_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminumIngot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_QuantumEnergy_C": {
+   "en": "Excited Photonic Matter",
+   "pt": "Matéria fotônica energizada",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 3.0,
+   "entradas": [],
+   "saidas": [
+    {
+     "item": "Desc_QuantumEnergy_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_QuartzCrystal_C": {
+   "en": "Quartz Crystal",
+   "pt": "Cristal de Quartzo",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 3.0
+    }
+   ]
+  },
+  "Recipe_Quartz_Bauxite_C": {
+   "en": "Raw Quartz (Bauxite)",
+   "pt": "Quartzo bruto (Bauxita)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_OreBauxite_C",
+     "qtd": 10.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Quartz_Coal_C": {
+   "en": "Raw Quartz (Coal)",
+   "pt": "Quartzo bruto (Carvão)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 24.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Quickwire_C": {
+   "en": "Quickwire",
+   "pt": "Fio-veloz",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 5.0,
+   "entradas": [
+    {
+     "item": "Desc_GoldIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_RadioControlUnit_C": {
+   "en": "Radio Control Unit",
+   "pt": "Unidade de controle de rádio",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 48.0,
+   "entradas": [
+    {
+     "item": "Desc_AluminumCasing_C",
+     "qtd": 32.0
+    },
+    {
+     "item": "Desc_CrystalOscillator_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Computer_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_ModularFrameLightweight_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Rebar_Explosive_C": {
+   "en": "Explosive Rebar",
+   "pt": "Vergalhão Explosivo",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_SpikedRebar_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_GunpowderMK2_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Rebar_Explosive_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Rebar_Spreadshot_C": {
+   "en": "Shatter Rebar",
+   "pt": "Vergalhão de Estilhaços",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_SpikedRebar_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Rebar_Spreadshot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Rebar_Stunshot_C": {
+   "en": "Stun Rebar",
+   "pt": "Vergalhão Atordoante",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SpikedRebar_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_HighSpeedWire_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Rebar_Stunshot_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_ResidualFuel_C": {
+   "en": "Residual Fuel",
+   "pt": "Combustível residual",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 6.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_ResidualPlastic_C": {
+   "en": "Residual Plastic",
+   "pt": "Plástico residual",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_PolymerResin_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Plastic_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_ResidualRubber_C": {
+   "en": "Residual Rubber",
+   "pt": "Borracha residual",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_PolymerResin_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_RocketFuel_C": {
+   "en": "Rocket Fuel",
+   "pt": "Combustível de foguete",
+   "alternativa": false,
+   "maquina": "Desc_Blender_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidTurboFuel_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_NitricAcid_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_RocketFuel_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_CompactedCoal_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Rotor_C": {
+   "en": "Rotor",
+   "pt": "Rotor",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 15.0,
+   "entradas": [
+    {
+     "item": "Desc_IronRod_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 25.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Rubber_C": {
+   "en": "Rubber",
+   "pt": "Borracha",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_LiquidOil_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_SAMFluctuator_C": {
+   "en": "SAM Fluctuator",
+   "pt": "Flutuador de MAE",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SAMFluctuator_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Screw_C": {
+   "en": "Screws",
+   "pt": "Parafuso",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_IronRod_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IronScrew_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_Silica_C": {
+   "en": "Silica",
+   "pt": "Sílica",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 8.0,
+   "entradas": [
+    {
+     "item": "Desc_RawQuartz_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Silica_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_SingularityCell_C": {
+   "en": "Singularity Cell",
+   "pt": "Célula de singularidade",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_SpaceElevatorPart_9_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkMatter_C",
+     "qtd": 20.0
+    },
+    {
+     "item": "Desc_IronPlate_C",
+     "qtd": 100.0
+    },
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 200.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SingularityCell_C",
+     "qtd": 10.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_10_C": {
+   "en": "Biochemical Sculptor",
+   "pt": "Escultor bioquímico",
+   "alternativa": false,
+   "maquina": "Desc_Blender_C",
+   "tempo": 120.0,
+   "entradas": [
+    {
+     "item": "Desc_SpaceElevatorPart_7_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_FicsiteMesh_C",
+     "qtd": 80.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_10_C",
+     "qtd": 4.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_11_C": {
+   "en": "Ballistic Warp Drive",
+   "pt": "Motor de dobra balístico",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_SpaceElevatorPart_8_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_SingularityCell_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_QuantumOscillator_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_DarkMatter_C",
+     "qtd": 40.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_11_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_12_C": {
+   "en": "AI Expansion Server",
+   "pt": "Servidor de expansão de IA",
+   "alternativa": false,
+   "maquina": "Desc_QuantumEncoder_C",
+   "tempo": 15.0,
+   "entradas": [
+    {
+     "item": "Desc_SpaceElevatorPart_6_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_TemporalProcessor_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_QuantumOscillator_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_QuantumEnergy_C",
+     "qtd": 25.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_12_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 25.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_1_C": {
+   "en": "Smart Plating",
+   "pt": "Chapa avançada",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 30.0,
+   "entradas": [
+    {
+     "item": "Desc_IronPlateReinforced_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Rotor_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_1_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_2_C": {
+   "en": "Versatile Framework",
+   "pt": "Estrutura versátil",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_ModularFrame_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_SteelPlate_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_2_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_3_C": {
+   "en": "Automated Wiring",
+   "pt": "Fiação automatizada",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 24.0,
+   "entradas": [
+    {
+     "item": "Desc_Stator_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Cable_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_3_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_4_C": {
+   "en": "Modular Engine",
+   "pt": "Motor modular",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_Motor_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_Rubber_C",
+     "qtd": 15.0
+    },
+    {
+     "item": "Desc_SpaceElevatorPart_1_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_4_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_5_C": {
+   "en": "Adaptive Control Unit",
+   "pt": "Unidade de controle adaptativa",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 60.0,
+   "entradas": [
+    {
+     "item": "Desc_SpaceElevatorPart_3_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_CircuitBoard_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_ModularFrameHeavy_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Computer_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_5_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_6_C": {
+   "en": "Magnetic Field Generator",
+   "pt": "Gerador de campo magnético",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 120.0,
+   "entradas": [
+    {
+     "item": "Desc_SpaceElevatorPart_2_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_ElectromagneticControlRod_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_6_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_7_C": {
+   "en": "Assembly Director System",
+   "pt": "Sistema diretor de montagem",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 80.0,
+   "entradas": [
+    {
+     "item": "Desc_SpaceElevatorPart_5_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_ComputerSuper_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_7_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_8_C": {
+   "en": "Thermal Propulsion Rocket",
+   "pt": "Foguete de propulsão térmica",
+   "alternativa": false,
+   "maquina": "Desc_ManufacturerMk1_C",
+   "tempo": 120.0,
+   "entradas": [
+    {
+     "item": "Desc_SpaceElevatorPart_4_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_MotorLightweight_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_CoolingSystem_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_ModularFrameFused_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_8_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_SpaceElevatorPart_9_C": {
+   "en": "Nuclear Pasta",
+   "pt": "Massa nuclear",
+   "alternativa": false,
+   "maquina": "Desc_HadronCollider_C",
+   "tempo": 120.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperDust_C",
+     "qtd": 200.0
+    },
+    {
+     "item": "Desc_PressureConversionCube_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpaceElevatorPart_9_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_SpikedRebar_C": {
+   "en": "Iron Rebar",
+   "pt": "Vergalhão de Ferro",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_IronRod_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SpikedRebar_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_Stator_C": {
+   "en": "Stator",
+   "pt": "Estator",
+   "alternativa": false,
+   "maquina": "Desc_AssemblerMk1_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 8.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Stator_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_SteelBeam_C": {
+   "en": "Steel Beam",
+   "pt": "Viga de Aço",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 4.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelPlate_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_SteelPipe_C": {
+   "en": "Steel Pipe",
+   "pt": "Tubulação de Aço",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SteelIngot_C",
+     "qtd": 3.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SteelPipe_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Sulfur_Coal_C": {
+   "en": "Sulfur (Coal)",
+   "pt": "Enxofre (Carvão)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_Coal_C",
+     "qtd": 20.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Sulfur_Iron_C": {
+   "en": "Sulfur (Iron)",
+   "pt": "Enxofre (Ferro)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_OreIron_C",
+     "qtd": 30.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_SulfuricAcid_C": {
+   "en": "Sulfuric Acid",
+   "pt": "Ácido sulfúrico",
+   "alternativa": false,
+   "maquina": "Desc_OilRefinery_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_Sulfur_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_Water_C",
+     "qtd": 5.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 5.0
+    }
+   ]
+  },
+  "Recipe_SuperpositionOscillator_C": {
+   "en": "Superposition Oscillator",
+   "pt": "Oscilador de superposição",
+   "alternativa": false,
+   "maquina": "Desc_QuantumEncoder_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_DarkMatter_C",
+     "qtd": 6.0
+    },
+    {
+     "item": "Desc_CrystalOscillator_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_AluminumPlate_C",
+     "qtd": 9.0
+    },
+    {
+     "item": "Desc_QuantumEnergy_C",
+     "qtd": 25.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_QuantumOscillator_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 25.0
+    }
+   ]
+  },
+  "Recipe_SyntheticPowerShard_C": {
+   "en": "Synthetic Power Shard",
+   "pt": "Estilhaço de energia sintético",
+   "alternativa": false,
+   "maquina": "Desc_QuantumEncoder_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_TimeCrystal_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_DarkMatter_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_QuartzCrystal_C",
+     "qtd": 12.0
+    },
+    {
+     "item": "Desc_QuantumEnergy_C",
+     "qtd": 12.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_CrystalShard_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_TemporalProcessor_C": {
+   "en": "Neural-Quantum Processor",
+   "pt": "Processador neuroquântico",
+   "alternativa": false,
+   "maquina": "Desc_QuantumEncoder_C",
+   "tempo": 20.0,
+   "entradas": [
+    {
+     "item": "Desc_TimeCrystal_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_ComputerSuper_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_FicsiteMesh_C",
+     "qtd": 15.0
+    },
+    {
+     "item": "Desc_QuantumEnergy_C",
+     "qtd": 25.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_TemporalProcessor_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_DarkEnergy_C",
+     "qtd": 25.0
+    }
+   ]
+  },
+  "Recipe_TimeCrystal_C": {
+   "en": "Time Crystal",
+   "pt": "Cronocristal",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 10.0,
+   "entradas": [
+    {
+     "item": "Desc_Diamond_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_TimeCrystal_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_UnpackageAlumina_C": {
+   "en": "Unpackage Alumina Solution",
+   "pt": "Desenvasar Solução de Alumina",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedAlumina_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_AluminaSolution_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_UnpackageBioFuel_C": {
+   "en": "Unpackage Liquid Biofuel",
+   "pt": "Desenvasar Biocombustível líquido",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedBiofuel_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidBiofuel_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_UnpackageFuel_C": {
+   "en": "Unpackage Fuel",
+   "pt": "Desenvasar Combustível",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_Fuel_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidFuel_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_UnpackageIonizedFuel_C": {
+   "en": "Unpackage Ionized Fuel",
+   "pt": "Desenvasar Combustível ionizado",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedIonizedFuel_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_IonizedFuel_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_GasTank_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_UnpackageNitricAcid_C": {
+   "en": "Unpackage Nitric Acid",
+   "pt": "Desenvasar Ácido nítrico",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 3.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedNitricAcid_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NitricAcid_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_GasTank_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_UnpackageNitrogen_C": {
+   "en": "Unpackage Nitrogen Gas",
+   "pt": "Desenvasar Gás nitrogênio",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedNitrogenGas_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_NitrogenGas_C",
+     "qtd": 4.0
+    },
+    {
+     "item": "Desc_GasTank_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_UnpackageOilResidue_C": {
+   "en": "Unpackage Heavy Oil Residue",
+   "pt": "Desenvasar Resíduo pesado de petróleo",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedOilResidue_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_HeavyOilResidue_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_UnpackageOil_C": {
+   "en": "Unpackage Oil",
+   "pt": "Desenvasar Petróleo",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 2.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedOil_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidOil_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_UnpackageRocketFuel_C": {
+   "en": "Unpackage Rocket Fuel",
+   "pt": "Desenvasar Combustível de foguete",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedRocketFuel_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_RocketFuel_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_GasTank_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_UnpackageSulfuricAcid_C": {
+   "en": "Unpackage Sulfuric Acid",
+   "pt": "Desenvasar Ácido sulfúrico",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedSulfuricAcid_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 1.0
+    }
+   ]
+  },
+  "Recipe_UnpackageTurboFuel_C": {
+   "en": "Unpackage Turbofuel",
+   "pt": "Desenvasar Turbocombustível",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_TurboFuel_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_LiquidTurboFuel_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_UnpackageWater_C": {
+   "en": "Unpackage Water",
+   "pt": "Desenvasar Água",
+   "alternativa": false,
+   "maquina": "Desc_Packager_C",
+   "tempo": 1.0,
+   "entradas": [
+    {
+     "item": "Desc_PackagedWater_C",
+     "qtd": 2.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Water_C",
+     "qtd": 2.0
+    },
+    {
+     "item": "Desc_FluidCanister_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_UraniumCell_C": {
+   "en": "Encased Uranium Cell",
+   "pt": "Célula de Urânio revestida",
+   "alternativa": false,
+   "maquina": "Desc_Blender_C",
+   "tempo": 12.0,
+   "entradas": [
+    {
+     "item": "Desc_OreUranium_C",
+     "qtd": 10.0
+    },
+    {
+     "item": "Desc_Cement_C",
+     "qtd": 3.0
+    },
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 8.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_UraniumCell_C",
+     "qtd": 5.0
+    },
+    {
+     "item": "Desc_SulfuricAcid_C",
+     "qtd": 2.0
+    }
+   ]
+  },
+  "Recipe_Uranium_Bauxite_C": {
+   "en": "Uranium Ore (Bauxite)",
+   "pt": "Minério de Urânio (Bauxita)",
+   "alternativa": false,
+   "maquina": "Desc_Converter_C",
+   "tempo": 6.0,
+   "entradas": [
+    {
+     "item": "Desc_SAMIngot_C",
+     "qtd": 1.0
+    },
+    {
+     "item": "Desc_OreBauxite_C",
+     "qtd": 48.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_OreUranium_C",
+     "qtd": 12.0
+    }
+   ]
+  },
+  "Recipe_Wire_C": {
+   "en": "Wire",
+   "pt": "Fio",
+   "alternativa": false,
+   "maquina": "Desc_ConstructorMk1_C",
+   "tempo": 4.0,
+   "entradas": [
+    {
+     "item": "Desc_CopperIngot_C",
+     "qtd": 1.0
+    }
+   ],
+   "saidas": [
+    {
+     "item": "Desc_Wire_C",
+     "qtd": 2.0
+    }
+   ]
+  }
+ },
+ "maquinas": {
+  "Desc_AssemblerMk1_C": {
+   "en": "Assembler",
+   "pt": "Montadora",
+   "energia": 15.0,
+   "somersloops": 2,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_Blender_C": {
+   "en": "Blender",
+   "pt": "Misturador",
+   "energia": 75.0,
+   "somersloops": 4,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_ConstructorMk1_C": {
+   "en": "Constructor",
+   "pt": "Construtor",
+   "energia": 4.0,
+   "somersloops": 1,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_Converter_C": {
+   "en": "Converter",
+   "pt": "Conversor",
+   "energia": 0.0,
+   "somersloops": 2,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_FoundryMk1_C": {
+   "en": "Foundry",
+   "pt": "Fundição",
+   "energia": 16.0,
+   "somersloops": 2,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_FrackingExtractor_C": {
+   "en": "Resource Well Extractor",
+   "pt": "Extrator de poço de recurso",
+   "energia": 0.0
+  },
+  "Desc_GeneratorBiomass_Automated_C": {
+   "en": "Biomass Burner",
+   "pt": "Incinerador de Biomassa",
+   "energia": 0.0
+  },
+  "Desc_GeneratorCoal_C": {
+   "en": "Coal-Powered Generator",
+   "pt": "Gerador a Carvão",
+   "energia": 0.0
+  },
+  "Desc_GeneratorFuel_C": {
+   "en": "Fuel-Powered Generator",
+   "pt": "Gerador a Combustível",
+   "energia": 0.0
+  },
+  "Desc_GeneratorNuclear_C": {
+   "en": "Nuclear Power Plant",
+   "pt": "Usina nuclear",
+   "energia": 0.0
+  },
+  "Desc_HadronCollider_C": {
+   "en": "Particle Accelerator",
+   "pt": "Acelerador de partículas",
+   "energia": 0.0,
+   "somersloops": 4,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_IndustrialTank_C": {
+   "en": "Industrial Fluid Buffer",
+   "pt": "Tanque de fluido industrial",
+   "energia": 0.0
+  },
+  "Desc_ManufacturerMk1_C": {
+   "en": "Manufacturer",
+   "pt": "Fabricante",
+   "energia": 55.0,
+   "somersloops": 4,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_MinerMk1_C": {
+   "en": "Miner Mk.1",
+   "pt": "Mineradora v.1",
+   "energia": 5.0
+  },
+  "Desc_MinerMk2_C": {
+   "en": "Miner Mk.2",
+   "pt": "Mineradora v.2",
+   "energia": 15.0
+  },
+  "Desc_MinerMk3_C": {
+   "en": "Miner Mk.3",
+   "pt": "Mineradora v.3",
+   "energia": 45.0
+  },
+  "Desc_OilPump_C": {
+   "en": "Oil Extractor",
+   "pt": "Extrator de Petróleo",
+   "energia": 40.0
+  },
+  "Desc_OilRefinery_C": {
+   "en": "Refinery",
+   "pt": "Refinaria",
+   "energia": 30.0,
+   "somersloops": 2,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_Packager_C": {
+   "en": "Packager",
+   "pt": "Envasadora",
+   "energia": 10.0
+  },
+  "Desc_PipeStorageTank_C": {
+   "en": "Fluid Buffer",
+   "pt": "Tanque de fluido",
+   "energia": 0.0
+  },
+  "Desc_QuantumEncoder_C": {
+   "en": "Quantum Encoder",
+   "pt": "Codificador quântico",
+   "energia": 0.0,
+   "somersloops": 4,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_SmelterMk1_C": {
+   "en": "Smelter",
+   "pt": "Fornalha",
+   "energia": 4.0,
+   "somersloops": 1,
+   "somersloopExpoente": 2.0
+  },
+  "Desc_StorageContainerMk1_C": {
+   "en": "Storage Container",
+   "pt": "Contêiner de armazenamento",
+   "energia": 0.0
+  },
+  "Desc_StorageContainerMk2_C": {
+   "en": "Industrial Storage Container",
+   "pt": "Contêiner de armazenamento industrial",
+   "energia": 0.0
+  },
+  "Desc_WaterPump_C": {
+   "en": "Water Extractor",
+   "pt": "Bomba d'água",
+   "energia": 20.0
+  }
+ },
+ "extratores": {
+  "Desc_MinerMk1_C": {
+   "recursos": [
+    "Desc_OreIron_C",
+    "Desc_Coal_C",
+    "Desc_OreCopper_C",
+    "Desc_Stone_C",
+    "Desc_RawQuartz_C",
+    "Desc_SAM_C",
+    "Desc_OreBauxite_C",
+    "Desc_OreGold_C",
+    "Desc_Sulfur_C",
+    "Desc_OreUranium_C"
+   ],
+   "porCiclo": 1.0,
+   "ciclo": 1.0,
+   "pureza": true
+  },
+  "Desc_OilPump_C": {
+   "recursos": [
+    "Desc_LiquidOil_C"
+   ],
+   "porCiclo": 2.0,
+   "ciclo": 1.0,
+   "pureza": true
+  },
+  "Desc_MinerMk2_C": {
+   "recursos": [
+    "Desc_OreIron_C",
+    "Desc_Coal_C",
+    "Desc_OreCopper_C",
+    "Desc_Stone_C",
+    "Desc_RawQuartz_C",
+    "Desc_SAM_C",
+    "Desc_OreBauxite_C",
+    "Desc_OreGold_C",
+    "Desc_Sulfur_C",
+    "Desc_OreUranium_C"
+   ],
+   "porCiclo": 1.0,
+   "ciclo": 0.5,
+   "pureza": true
+  },
+  "Desc_MinerMk3_C": {
+   "recursos": [
+    "Desc_OreIron_C",
+    "Desc_Coal_C",
+    "Desc_OreCopper_C",
+    "Desc_Stone_C",
+    "Desc_RawQuartz_C",
+    "Desc_SAM_C",
+    "Desc_OreBauxite_C",
+    "Desc_OreGold_C",
+    "Desc_Sulfur_C",
+    "Desc_OreUranium_C"
+   ],
+   "porCiclo": 1.0,
+   "ciclo": 0.25,
+   "pureza": true
+  },
+  "Desc_WaterPump_C": {
+   "recursos": [
+    "Desc_Water_C"
+   ],
+   "porCiclo": 2.0,
+   "ciclo": 1.0,
+   "pureza": false
+  },
+  "Desc_FrackingExtractor_C": {
+   "recursos": [
+    "Desc_LiquidOil_C",
+    "Desc_NitrogenGas_C",
+    "Desc_Water_C"
+   ],
+   "porCiclo": 1.0,
+   "ciclo": 1.0,
+   "pureza": true
+  }
+ },
+ "geradores": {
+  "Desc_GeneratorBiomass_Automated_C": {
+   "combustiveis": [
+    "Desc_Leaves_C",
+    "Desc_Wood_C",
+    "Desc_Mycelia_C",
+    "Desc_GenericBiomass_C",
+    "Desc_Biofuel_C",
+    "Desc_PackagedBiofuel_C"
+   ],
+   "energia": 30.0,
+   "agua": false,
+   "consumo": {
+    "Desc_Leaves_C": 120.0,
+    "Desc_Wood_C": 18.0,
+    "Desc_Mycelia_C": 90.0,
+    "Desc_GenericBiomass_C": 10.0,
+    "Desc_Biofuel_C": 4.0,
+    "Desc_PackagedBiofuel_C": 2.4
+   },
+   "aguaPorMin": 0.0,
+   "subproduto": {}
+  },
+  "Desc_GeneratorCoal_C": {
+   "combustiveis": [
+    "Desc_Coal_C",
+    "Desc_CompactedCoal_C",
+    "Desc_PetroleumCoke_C"
+   ],
+   "energia": 75.0,
+   "agua": true,
+   "consumo": {
+    "Desc_Coal_C": 15.0,
+    "Desc_CompactedCoal_C": 7.142857,
+    "Desc_PetroleumCoke_C": 25.0
+   },
+   "aguaPorMin": 45.0,
+   "subproduto": {}
+  },
+  "Desc_GeneratorFuel_C": {
+   "combustiveis": [
+    "Desc_LiquidFuel_C",
+    "Desc_LiquidTurboFuel_C",
+    "Desc_LiquidBiofuel_C",
+    "Desc_RocketFuel_C",
+    "Desc_IonizedFuel_C"
+   ],
+   "energia": 250.0,
+   "agua": false,
+   "consumo": {
+    "Desc_LiquidFuel_C": 20.0,
+    "Desc_LiquidTurboFuel_C": 7.5,
+    "Desc_LiquidBiofuel_C": 20.0,
+    "Desc_RocketFuel_C": 4.166667,
+    "Desc_IonizedFuel_C": 3.0
+   },
+   "aguaPorMin": 0.0,
+   "subproduto": {}
+  },
+  "Desc_GeneratorNuclear_C": {
+   "combustiveis": [
+    "Desc_NuclearFuelRod_C",
+    "Desc_PlutoniumFuelRod_C",
+    "Desc_FicsoniumFuelRod_C"
+   ],
+   "energia": 2500.0,
+   "agua": true,
+   "consumo": {
+    "Desc_NuclearFuelRod_C": 0.2,
+    "Desc_PlutoniumFuelRod_C": 0.1,
+    "Desc_FicsoniumFuelRod_C": 1.0
+   },
+   "aguaPorMin": 240.0,
+   "subproduto": {
+    "Desc_NuclearFuelRod_C": {
+     "item": "Desc_NuclearWaste_C",
+     "porMin": 10.0
+    },
+    "Desc_PlutoniumFuelRod_C": {
+     "item": "Desc_PlutoniumWaste_C",
+     "porMin": 1.0
+    }
+   }
+  }
+ }
+}

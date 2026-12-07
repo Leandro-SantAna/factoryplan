@@ -1,0 +1,30 @@
+# Dependências
+node_modules/
+
+# Build e pacotes
+dist/
+out/
+release/
+*.tsbuildinfo
+
+# Dados de desenvolvimento (workspaces e configuração locais)
+dev-data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Ambiente e segredos
+.env
+.env.*
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Pastas internas (documentação, referências, configuração do Claude): fora do repositório
+.claude/
+.docs/
+.examples/

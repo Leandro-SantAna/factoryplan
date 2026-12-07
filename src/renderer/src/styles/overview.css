@@ -1,0 +1,730 @@
+/* ---------- Visão geral (features/overview) ---------- */
+.ov-screen {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+.ov-screen .spacer,
+.ck-screen .spacer {
+  flex: 1;
+}
+.ov-dim {
+  color: #7d848f;
+}
+.ov-head {
+  padding: 20px 24px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+}
+.ov-title {
+  flex: 1 1 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ov-title h1 {
+  font-size: 22px;
+}
+.ov-modes {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 10px;
+  background: #181b20;
+  border: 1px solid var(--line);
+}
+.ov-modes button {
+  height: 30px;
+  border: none;
+  border-radius: 7px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.ov-modes button[aria-selected='true'] {
+  background: var(--line-2);
+  color: #fff;
+}
+
+/* Indicadores */
+.ov-kpis {
+  padding: 16px 24px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+}
+.ov-kpi {
+  border-radius: 12px;
+  background: #181b20;
+  border: 1px solid var(--line);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ov-kpi-label {
+  font-size: 11px;
+  color: var(--muted);
+}
+.ov-kpi-val {
+  font-size: 22px;
+  font-weight: 600;
+}
+.ov-kpi-sub {
+  font-size: 11px;
+  color: #7d848f;
+}
+
+/* Filtros */
+.ov-filters {
+  padding: 16px 24px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.ov-search {
+  height: 32px;
+  width: 240px;
+  border-radius: 8px;
+  border: 1px solid var(--line-3);
+  background: #181b20;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+}
+.ov-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 12px;
+}
+.ov-chip {
+  height: 32px;
+  border-radius: 16px;
+  border: 1px solid var(--line-3);
+  background: #181b20;
+  color: var(--text-2);
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.ov-chip:hover {
+  border-color: #4a505a;
+}
+.ov-chip span {
+  font-size: 11px;
+  color: #7d848f;
+}
+.ov-chip[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: #2a2216;
+  color: #ffc35c;
+}
+.ov-chip[aria-pressed='true'] span {
+  color: var(--accent);
+}
+.ov-legend {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.ov-legend span,
+.ck-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ov-legend i,
+.ck-legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+/* Conteúdo: tabela (ou matriz) + painel do produto */
+.ov-body {
+  flex: 1;
+  padding: 0 24px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px;
+}
+.ov-table-wrap {
+  flex: 999 1 640px;
+  min-width: 0;
+  border-radius: 12px;
+  background: #16191d;
+  border: 1px solid var(--line);
+  overflow-x: auto;
+}
+.ov-table {
+  min-width: 760px;
+  font-size: 12px;
+}
+.ov-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) 92px 84px 84px 84px 92px repeat(var(--dest, 1), 92px);
+  align-items: center;
+}
+.ov-row > span {
+  padding: 7px 10px;
+}
+.ov-row > span:first-child {
+  padding-left: 14px;
+}
+.ov-row > span:last-child {
+  padding-right: 14px;
+}
+.ov-th {
+  color: var(--muted);
+  font-size: 11px;
+  border-bottom: 1px solid var(--line);
+}
+.ov-th > span {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.r {
+  text-align: right;
+  justify-content: flex-end;
+}
+.b {
+  font-weight: 600;
+}
+.ov-group {
+  width: 100%;
+  height: 36px;
+  border: none;
+  border-bottom: 1px solid #23272e;
+  background: #14171b;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+.ov-group > svg {
+  color: var(--muted);
+}
+.ov-bp-tag {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  border-radius: 5px;
+  color: #121418;
+  font-size: 9px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ov-trem {
+  color: var(--muted);
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ov-item {
+  border: none;
+  border-bottom: 1px solid #1f2329;
+  background: transparent;
+  color: var(--text);
+  padding: 0;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+.ov-item:hover {
+  background: #1c2026;
+}
+.ov-item.sel {
+  background: #202731;
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.ov-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  font-weight: 500;
+}
+.ov-row .ov-name {
+  padding-left: 36px !important;
+}
+.ov-elbow {
+  width: 10px;
+  height: 14px;
+  flex: none;
+  margin-top: -10px;
+  border-left: 1px solid var(--line-4);
+  border-bottom: 1px solid var(--line-4);
+  border-bottom-left-radius: 4px;
+}
+.ov-prod-icon {
+  flex: none;
+  border-radius: 6px;
+  background: #22262d;
+  border: 1px solid var(--line-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+}
+.ov-bar {
+  display: flex;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #22262d;
+}
+.ov-bar.tall {
+  height: 12px;
+  border-radius: 6px;
+}
+.ov-bar > span {
+  display: block;
+  height: 100%;
+}
+.ov-cell-bar {
+  display: block;
+}
+.ov-empty {
+  padding: 32px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* Matriz "Quem consome o quê" */
+.ov-matrix-note {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  color: var(--muted);
+}
+.ov-matrix-scroll {
+  overflow-x: auto;
+}
+.ov-matrix {
+  width: max-content;
+  min-width: 100%;
+  font-size: 12px;
+}
+.ov-mx-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 230px 84px repeat(var(--cols), 66px) 74px 74px;
+  align-items: stretch;
+}
+.ov-mx-row > span {
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+}
+.ov-mx-row .sticky {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: #16191d;
+  padding-left: 14px;
+}
+.ov-mx-row.ov-item .sticky {
+  padding-left: 36px;
+}
+.ov-mx-row.ov-item:hover .sticky {
+  background: #1c2026;
+}
+.ov-mx-row.ov-item.sel .sticky {
+  background: #202731;
+}
+.ov-mx-super {
+  align-items: end;
+}
+.ov-mx-span {
+  grid-column: span var(--cols);
+  margin: 8px 6px 0;
+  padding: 0 0 4px !important;
+  border-bottom: 1px solid var(--line-4);
+  color: var(--muted);
+  font-size: 11px;
+  justify-content: center;
+}
+.ov-mx-col {
+  color: var(--text-2);
+  font-weight: 500;
+  border-left: 1px solid #1f2329;
+  line-height: 1.25;
+  justify-content: center;
+  text-align: center;
+}
+.ov-mx-sep {
+  border-left: 1px solid var(--line);
+}
+.ov-mx-group {
+  height: 30px;
+  display: flex;
+  border-bottom: 1px solid #23272e;
+  background: #14171b;
+}
+.ov-mx-group .sticky {
+  position: sticky;
+  left: 0;
+  background: #14171b;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.ov-mx-cell {
+  justify-content: center;
+  border-left: 1px solid #1f2329;
+  padding: 6px 4px !important;
+}
+.ov-mx-cell.empty {
+  color: var(--line-4);
+}
+
+/* Painel do produto */
+.ov-detail {
+  flex: 1 1 320px;
+  max-width: 380px;
+  border-radius: 12px;
+  background: #1b1e23;
+  border: 1px solid var(--line-2);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+}
+.ov-d-head {
+  padding: 16px 16px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.ov-d-title {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ov-d-title b {
+  font-family: var(--font-title);
+  font-size: 16px;
+  font-weight: 600;
+}
+.ov-open {
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--line-4);
+  background: transparent;
+  color: var(--text);
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ov-open:hover {
+  border-color: #5a606a;
+}
+.ov-d-sec {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.ov-d-sec.last {
+  border-bottom: none;
+}
+.ov-d-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.ov-d-grid > div {
+  border-radius: 8px;
+  background: #16191d;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ov-d-grid span {
+  font-size: 11px;
+  color: var(--muted);
+}
+.ov-d-grid b {
+  font-size: 15px;
+}
+.ov-d-grid i {
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 400;
+  color: #7d848f;
+}
+.ov-d-train {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+}
+.ov-d-line {
+  width: 4px;
+  align-self: stretch;
+  border-radius: 2px;
+}
+.ov-d-cons {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+.ov-d-cons .row-between {
+  font-size: 12px;
+}
+.ov-d-consbar {
+  display: block;
+  height: 4px;
+  border-radius: 2px;
+  background: #22262d;
+}
+.ov-d-consbar span {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: #6fb7e8;
+}
+.ov-d-sobra {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--text-2);
+}
+.ov-d-sobra i {
+  width: 10px;
+  height: 10px;
+  flex: none;
+  border-radius: 2px;
+}
+.ov-d-sobra b {
+  color: var(--accent);
+}
+
+/* Selo de erros na aba Verificação */
+.tab-badge {
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: #f08a8a;
+  color: #121418;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Enviado com o ícone de trem quando parte vai de trem. */
+.ov-sent {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.ov-sent-train {
+  display: inline-flex;
+  color: #6FB7E8;
+}
+/* Cabeçalho "Enviado" sobre as duas subcolunas (Trem | Direto). */
+.ov-th {
+  align-items: end;
+}
+.ov-row > .ov-th-split {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0;
+}
+.ov-th-split > span {
+  padding: 7px 10px;
+}
+.ov-th-split .ov-th-group {
+  grid-column: span 2;
+  text-align: center;
+  padding: 2px 10px 4px;
+  border-bottom: 1px solid var(--line);
+}
+
+/* As duas tabelas com as mesmas alturas (cabeçalho, grupo e linha): trocar de modo mantém cada
+   produto no mesmo lugar da tela. */
+.ov-filters .ov-modes {
+  margin-left: 8px;
+}
+.ov-row.ov-th {
+  height: 56px;
+  align-items: end;
+}
+.ov-row.ov-th > span {
+  padding-top: 0;
+  padding-bottom: 9px;
+}
+.ov-row.ov-th > .ov-th-split > span {
+  padding-bottom: 9px;
+}
+.ov-th-split .ov-th-group {
+  padding: 0 10px 4px !important;
+  margin-bottom: 6px;
+}
+.ov-mx-super {
+  height: 20px;
+}
+.ov-mx-span {
+  margin-top: 0;
+}
+.ov-mx-row.ov-th {
+  height: 36px;
+  border-bottom: 1px solid var(--line);
+}
+.ov-mx-row.ov-th > span {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.ov-group,
+.ov-mx-group {
+  height: 36px;
+  box-sizing: border-box;
+}
+.ov-row.ov-item,
+.ov-mx-row.ov-item {
+  height: 43px;
+  box-sizing: border-box;
+}
+.ov-mx-row.ov-item > span {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Grupo da matriz é um botão (recolher), como na lista. */
+button.ov-mx-group {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #23272e;
+  padding: 0;
+  color: var(--text);
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+.ov-mx-group .sticky > svg {
+  color: var(--muted);
+}
+.ov-mx-group .sticky {
+  font-weight: 400;
+}
+/* Cores invertidas: linha do blueprint com o fundo da tabela, linha do produto mais escura. */
+.ov-group,
+.ov-mx-group,
+.ov-mx-group .sticky {
+  background: #16191d;
+}
+.ov-item,
+.ov-mx-row.ov-item .sticky {
+  background: #14171b;
+}
+.ov-item:hover,
+.ov-mx-row.ov-item:hover .sticky {
+  background: #1c2026;
+}
+.ov-item.sel,
+.ov-mx-row.ov-item.sel .sticky {
+  background: #202731;
+}
+.ov-row.ov-th > .ov-th-split {
+  padding: 0;
+}
+
+/* Tabela única: as colunas de destino substituem a barra e a matriz. */
+.ov-table {
+  min-width: max-content;
+}
+.ov-row > .ov-th-split.dest {
+  grid-column: span var(--dest, 1);
+  grid-template-columns: repeat(var(--dest, 1), 1fr);
+}
+.ov-th-split.dest .ov-th-group {
+  grid-column: 1 / -1;
+}
+.ov-dest-col {
+  text-align: center;
+  color: var(--text-2);
+  font-weight: 500;
+  line-height: 1.25;
+  border-left: 1px solid #1f2329;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ov-row > .ov-mx-cell {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Enviado: Trem | Direto | Total. */
+.ov-row > .ov-th-split.sent {
+  grid-column: span 3;
+  grid-template-columns: repeat(3, 1fr);
+}
+.ov-th-split.sent .ov-th-group {
+  grid-column: 1 / -1;
+}
+
+/* Célula de destino com o que chega e ninguém usa (linha de baixo, laranja). */
+.ov-dest-cell {
+  flex-direction: column;
+  gap: 1px;
+  line-height: 1.15;
+}
+.ov-waste {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: #F5A524;
+  white-space: nowrap;
+}

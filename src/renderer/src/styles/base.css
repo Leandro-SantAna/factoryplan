@@ -1,0 +1,327 @@
+:root {
+  --bg: #121418;
+  --bg-deep: #0f1114;
+  --panel: #191c21;
+  --panel-2: #1f2329;
+  --field: #15181c;
+  --field-2: #14171b;
+  --raised: #22262c;
+  --active: #2a2f37;
+  --line: #2b3038;
+  --line-2: #2e333b;
+  --line-3: #343a43;
+  --line-4: #3a3f48;
+  --text: #e8eaed;
+  --text-2: #c6cbd2;
+  --muted: #9aa1ac;
+  --muted-2: #8c939e;
+  --accent: #f5a524;
+  --accent-ink: #121418;
+  --ok: #6fd39a;
+  --danger: #f48c8c;
+  --teal: #4fd1c5;
+  --teal-2: #7fe3d9;
+  --font: Inter, system-ui, sans-serif;
+  --font-title: 'Space Grotesk', Inter, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+/* App, não página: sem seleção de texto ao arrastar (ex.: Shift + arrastar no canvas).
+   Campos de texto continuam selecionáveis; o ID do workspace também, para poder copiar. */
+body {
+  user-select: none;
+  -webkit-user-select: none;
+}
+input,
+textarea,
+[contenteditable='true'],
+.mono.selectable {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 13px;
+  overflow: hidden;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: var(--font-title);
+  font-weight: 600;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* Barras de rolagem discretas no tema escuro */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #2e333b;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ---------- Peças reutilizadas ---------- */
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+.panel-head {
+  height: 56px;
+  flex: none;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.panel-head h2 {
+  font-size: 15px;
+}
+
+.card-box {
+  border-radius: 10px;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field {
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--line-3);
+  background: var(--field);
+  color: var(--text);
+  padding: 0 10px;
+  font-size: 13px;
+  outline: none;
+}
+.field:focus {
+  border-color: var(--accent);
+}
+textarea.field {
+  height: auto;
+  resize: vertical;
+  padding: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  border-color: var(--line-2);
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.label > span:first-child {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.picker {
+  height: 40px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--line-3);
+  background: var(--field);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px 0 6px;
+  font-size: 13px;
+  text-align: left;
+}
+.picker img {
+  width: 28px;
+  height: 28px;
+}
+.picker > span {
+  flex: 1;
+}
+
+.segmented {
+  display: grid;
+  gap: 2px;
+  background: var(--field);
+  border-radius: 8px;
+  padding: 3px;
+}
+.segmented button {
+  height: 30px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+}
+.segmented button[aria-pressed='true'] {
+  background: var(--line-2);
+  color: #fff;
+  font-weight: 600;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line-3);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.stepper button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  background: var(--raised);
+  font-size: 16px;
+}
+.stepper span {
+  width: 44px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  height: 36px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 18px;
+}
+.btn-danger {
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid #5a2a2a;
+  background: transparent;
+  color: var(--danger);
+  font-size: 12px;
+  padding: 0 12px;
+}
+.btn-dashed {
+  height: 32px;
+  border-radius: 8px;
+  border: 1px dashed var(--line-4);
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+}
+.btn-icon {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.switch {
+  width: 34px;
+  height: 20px;
+  flex: none;
+  border-radius: 10px;
+  border: none;
+  padding: 2px;
+  background: var(--line-4);
+  display: flex;
+  justify-content: flex-start;
+}
+.switch[aria-checked='true'] {
+  background: var(--accent);
+  justify-content: flex-end;
+}
+.switch::after {
+  content: '';
+  width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.avatar {
+  width: 26px;
+  height: 26px;
+  flex: none;
+  border-radius: 13px;
+  color: var(--accent-ink);
+  font-weight: 700;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thumb {
+  flex: none;
+  border-radius: 8px;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 4px;
+}

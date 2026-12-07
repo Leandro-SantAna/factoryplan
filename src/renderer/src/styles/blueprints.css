@@ -1,0 +1,568 @@
+.screen {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+/* ---------- Lista de blueprints (fixa e flutuante) ---------- */
+/* O contêiner anima a largura (280 fixa ↔ 64 trilho); a lista fica por cima do trilho.
+   Fechada, ela some com fade + deslize e fica só o trilho; quem abre e fecha é o botão
+   de alternar (o mouse não abre a lista). */
+.bp-side {
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  position: relative;
+  flex: none;
+  width: 64px;
+  display: flex;
+  z-index: 25;
+  transition: width 0.26s var(--ease);
+}
+.bp-side.pinned {
+  width: 280px;
+}
+.bp-list {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 280px;
+  background: var(--panel);
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  z-index: 40;
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  transition:
+    opacity 0.18s ease,
+    transform 0.24s var(--ease),
+    box-shadow 0.24s ease,
+    border-color 0.24s ease;
+}
+.bp-side.loose .bp-list {
+  opacity: 0;
+  transform: translateX(-16px);
+  pointer-events: none;
+}
+/* Com a lista fixa, o trilho fica escondido embaixo dela. */
+.bp-side.pinned .rail {
+  visibility: hidden;
+  transition: visibility 0s 0.26s;
+}
+
+.bp-list-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.slot {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slot img {
+  width: 30px;
+  height: 30px;
+}
+.bp-list-top {
+  display: flex;
+  gap: 6px;
+}
+.new-bp {
+  flex: 1;
+  height: 44px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+.pin-btn {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 10px;
+  border: 1px solid var(--line-2);
+  background: var(--raised);
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pin-btn[aria-pressed='true'] {
+  border-color: #6b5220;
+  background: #3a2e17;
+  color: var(--accent);
+}
+.bp-search {
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--line-2);
+  background: var(--field-2);
+  display: flex;
+  align-items: center;
+  color: var(--muted);
+}
+.bp-search .slot {
+  width: 42px;
+  height: 42px;
+}
+.bp-search input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font-size: 13px;
+}
+.hsep {
+  height: 1px;
+  background: var(--line-2);
+  margin: 4px 8px;
+}
+.bp-row-wrap {
+  position: relative;
+}
+.active-bar {
+  position: absolute;
+  left: -10px;
+  top: 10px;
+  width: 3px;
+  height: 24px;
+  border-radius: 0 3px 3px 0;
+  background: var(--accent);
+}
+.bp-row {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  padding: 0 8px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-align: left;
+  background: transparent;
+  color: #d3d7dd;
+}
+.bp-row:hover {
+  background: #22262c;
+}
+.bp-row[aria-current='true'] {
+  background: var(--active);
+  color: #fff;
+}
+.bp-row-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.bp-row-name,
+.bp-row-meta {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.bp-row-name {
+  font-size: 13px;
+  font-weight: 500;
+}
+.bp-row-meta {
+  font-size: 11px;
+  color: var(--muted);
+}
+.live-dot {
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 5px;
+  border: 2px solid var(--panel);
+  background: var(--ok);
+}
+.bp-list-foot {
+  padding: 10px;
+}
+.settings-link {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-2);
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+}
+
+/* ---------- Trilho de ícones ---------- */
+.rail {
+  flex: 0 0 64px;
+  width: 64px;
+  background: #15171b;
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 0;
+  position: relative;
+  z-index: 20;
+}
+.rail-item {
+  position: relative;
+  display: flex;
+}
+.rail-btn {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rail-btn img {
+  width: 30px;
+  height: 30px;
+}
+.rail-btn[aria-current='true'] {
+  background: var(--active);
+}
+.rail-btn.new {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.rail-btn .live-dot {
+  border-color: #15171b;
+}
+.rail-sep {
+  width: 28px;
+  height: 1px;
+  background: var(--line-2);
+  margin: 4px 0;
+}
+.tip {
+  position: absolute;
+  left: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  font-size: 12px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: var(--text);
+  color: var(--accent-ink);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.12s ease;
+  z-index: 30;
+}
+.rail-item:hover .tip {
+  opacity: 1;
+}
+
+/* ---------- Resumo do blueprint ---------- */
+.summary {
+  flex: 0 0 290px;
+  background: var(--panel);
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.summary-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sum-section {
+  border-radius: 10px;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+}
+.sum-toggle {
+  width: 100%;
+  height: 44px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.sum-title {
+  flex: 1;
+  text-align: left;
+}
+.sum-toggle .small {
+  font-weight: 400;
+}
+.sum-content {
+  padding: 0 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.flow-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.flow-row-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+.bar {
+  height: 5px;
+  border-radius: 3px;
+  background: var(--line);
+}
+.bar > div {
+  height: 5px;
+  border-radius: 3px;
+}
+.flow-link {
+  font-size: 11px;
+  color: var(--teal-2);
+  text-decoration: none;
+  cursor: pointer;
+}
+.final-product {
+  border-radius: 8px;
+  background: #26222f;
+  border: 1px solid #3d3552;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.leftover {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.leftover span {
+  flex: 1;
+}
+.leftover b {
+  color: var(--accent);
+}
+.checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.checklist label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.checklist input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.checklist label.done {
+  color: var(--muted-2);
+}
+.checklist label.done span {
+  text-decoration: line-through;
+}
+
+/* ---------- Área central ---------- */
+.bp-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.bp-head {
+  min-height: 56px;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.bp-title {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.bp-title h1 {
+  font-size: 18px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.chips {
+  display: flex;
+  gap: 8px;
+}
+.chip {
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 14px;
+  background: var(--raised);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+/* ---------- Painel do card ---------- */
+.card-panel {
+  flex: 0 0 340px;
+  background: var(--panel);
+  border-left: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.card-panel-head {
+  height: 56px;
+  flex: none;
+  padding: 0 8px 0 6px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.card-panel-head h2 {
+  margin-left: 8px;
+  flex: 1;
+  font-size: 15px;
+}
+.close-btn {
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 8px;
+  font-size: 12px;
+}
+.vsep {
+  width: 1px;
+  height: 20px;
+  background: var(--line-4);
+}
+.btn-icon.lg {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  color: var(--text-2);
+}
+.btn-icon.danger {
+  color: var(--danger);
+}
+.card-panel-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.kind-tag {
+  align-self: flex-start;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--bg);
+}
+.row-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.text-link {
+  border: none;
+  background: transparent;
+  color: var(--accent);
+  font-size: 11px;
+  padding: 0;
+  font-weight: 400;
+}
+.alt-tag {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--accent-ink);
+  background: #b79cf5;
+  border-radius: 4px;
+  padding: 1px 5px;
+  flex: none !important;
+}
+.range {
+  width: 100%;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.power-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 8px;
+  background: var(--field);
+  padding: 8px 10px;
+  font-size: 12px;
+}
+.link-box {
+  border-color: #1f4a46;
+}
+.link-seg button[aria-pressed='true'] {
+  background: #1f4a46;
+}
+.pin-detail {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.pin-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+}

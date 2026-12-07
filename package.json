@@ -1,0 +1,86 @@
+{
+  "name": "factoryplan",
+  "productName": "FactoryPlan",
+  "version": "1.0.0",
+  "description": "Planejador colaborativo de fábricas para Satisfactory",
+  "author": "Leandro",
+  "private": true,
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "dev:b": "node scripts/dev-b.mjs",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "dist": "electron-vite build && electron-builder --win --x64",
+    "release": "electron-vite build && electron-builder --win --x64 --publish always"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "5.3.0",
+    "@fontsource/jetbrains-mono": "5.3.0",
+    "@fontsource/space-grotesk": "5.3.0",
+    "@types/better-sqlite3": "7.6.13",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@vitejs/plugin-react": "5.2.0",
+    "@xyflow/react": "12.12.1",
+    "electron": "43.7.7",
+    "electron-builder": "26.18.0",
+    "electron-vite": "5.0.0",
+    "javascript-lp-solver": "0.4.24",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "typescript": "6.0.3",
+    "vite": "7.3.7",
+    "zustand": "5.0.8"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.0.3",
+    "electron-updater": "6.8.11",
+    "hyperswarm": "4.17.2",
+    "yjs": "13.6.33"
+  },
+  "build": {
+    "appId": "app.factoryplan",
+    "productName": "FactoryPlan",
+    "copyright": "FactoryPlan — fan-made tool, not affiliated with Coffee Stain Studios",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "FactoryPlan",
+      "artifactName": "FactoryPlan-Setup-${version}.exe"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Leandro-SantAna",
+        "repo": "factoryplan",
+        "releaseType": "release"
+      }
+    ]
+  },
+  "license": "MIT"
+}
